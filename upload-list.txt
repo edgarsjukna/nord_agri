@@ -1,0 +1,17 @@
+1. Zip
+
+   .next.js
+   public
+   next.config.js
+   package.json
+   server.js
+
+1. Stop App
+
+2. Delete all except .htaccess & node_modules
+
+3. Upload and unzip
+
+4. Run NPM Install (if needed)
+
+5. Start App

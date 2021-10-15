@@ -1,0 +1,45 @@
+{
+  "name": "nordagri",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "build & start": "next build && next start",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@apollo/client": "^3.3.19",
+    "@plaiceholder/next": "^2.0.3",
+    "classnames": "^2.2.6",
+    "dompurify": "^2.2.8",
+    "google-map-react": "^2.1.10",
+    "graphql": "^15.5.0",
+    "image-to-base64": "^2.2.0",
+    "lodash": "^4.17.21",
+    "moment": "^2.29.1",
+    "next": "^11.1.2",
+    "next-seo": "^4.24.0",
+    "nprogress": "^0.2.0",
+    "prop-types": "^15.7.2",
+    "react": "17.0.2",
+    "react-detect-click-outside": "^1.1.1",
+    "react-dom": "17.0.2",
+    "react-hook-form": "^7.10.1",
+    "react-player": "^2.9.0",
+    "react-responsive": "*",
+    "react-scroll": "^1.8.2",
+    "react-slick": "^0.28.1",
+    "sass": "^1.34.1",
+    "sharp": "^0.29.1",
+    "slick-carousel": "^1.8.1",
+    "universal-cookie": "^4.0.4"
+  },
+  "devDependencies": {
+    "postcss-flexbugs-fixes": "^5.0.2",
+    "postcss-import": "^14.0.2",
+    "postcss-preset-env": "^5.3.0",
+    "precss": "^3.1.2",
+    "tailwindcss": "^2.0.4"
+  }
+}

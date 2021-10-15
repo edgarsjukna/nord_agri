@@ -1,0 +1,524 @@
+.innerHtml a {
+  color: #566d42;
+  text-decoration: underline;
+  word-break: break-all;
+}
+.innerHtml a:hover {
+  color: #324621;
+  text-decoration: underline;
+}
+.innerHtml p {
+  margin-bottom: 1.5rem;
+}
+
+.innerHtml h1 {
+  font-size: 2em;
+  padding: 1.2em 0 0.5em 0;
+}
+.innerHtml h2 {
+  font-size: 1.8em;
+  padding: 1.2em 0 0.2em 0;
+}
+.innerHtml .remove-top-padding {
+  padding-top: 0;
+}
+.innerHtml h3 {
+  font-size: 1.5em;
+  padding: 1.2em 0 0.5em 0;
+}
+.innerHtml h4 {
+  font-size: 1.3em;
+  padding: 1.2em 0 0.5em 0;
+}
+.innerHtml h5 {
+  font-size: 1.1em;
+  padding: 1.2em 0 0.5em 0;
+}
+.innerHtml h1,
+.innerHtml h2,
+.innerHtml h3,
+.innerHtml h4,
+.innerHtml h5 {
+  line-height: 1.4em;
+}
+.innerHtml ul {
+  margin-left: 1em;
+}
+.innerHtml li {
+  position: relative;
+  margin-left: .4em;
+  padding: 1em 0;
+}
+.innerHtml li::before {
+  position: absolute;
+  left: -0.8em;
+  content: "•";
+  margin-right: 0.4em;
+  color: #678d20;
+  font-size: 1.25em;
+  line-height: 1.25em;
+}
+
+.innerHtml img {
+  /* padding: 2rem 0; */
+  width: 100%;
+  margin: 0 auto;
+}
+/* LOGISTICS TABLE */
+.innerHtml figure.logistics-table table {
+  margin: 2rem 0;
+  table-layout: fixed;
+  /* width: 100%; */
+}
+
+.innerHtml figure.logistics-table table, 
+.innerHtml figure.logistics-table th,
+.innerHtml figure.logistics-table td {
+  border: 1px solid #e5e7eb;
+}
+.innerHtml figure.logistics-table th,
+.innerHtml figure.logistics-table td {
+  padding: .5em;
+}
+
+.innerHtml figure.logistics-table td{
+  text-align: center;
+}
+.innerHtml figure.logistics-table td img{
+  padding: 3px;
+  margin: 0 auto;
+  width: 28px;
+  height: 28px;
+}
+
+.innerHtml figure.logistics-table thead th {
+  background-color: #2c2d31;
+  border: 1px solid rgba(255, 255, 255, .1);
+  color: #ffffff;
+  font-size: .8em;
+  font-weight: 200;
+  line-height: 1.4em;
+  min-width: 100px;
+  padding: .7rem .5rem;
+}
+.innerHtml figure.logistics-table thead th:nth-child(2) {
+  border-radius: 8px 0 0 0;
+}
+.innerHtml figure.logistics-table thead th:last-child {
+  border-radius: 0 8px 0 0;
+}
+
+.innerHtml figure.logistics-table thead th:nth-child(1) {
+  border-left-color: #FFFFFF;
+  background-color: #FFFFFF;
+}
+.innerHtml figure.logistics-table tr:nth-child(1) td:nth-child(1) {
+  border-radius: 8px 0 0 0;
+}
+.innerHtml figure.logistics-table tr:nth-child(5) td:nth-child(1) {
+  border-radius: 0 0 0 8px;
+}
+
+.innerHtml figure.logistics-table tr:nth-child(1) td:nth-child(1) {
+  background-color: #6bac1a;
+  border: 1px solid rgba(255, 255, 255, 0);
+  padding: 0 1rem;
+  color: white;
+  font-weight: 600;
+}
+.innerHtml figure.logistics-table tr:nth-child(2) td:nth-child(1) {
+  background-color: #895711;
+  border: 1px solid rgba(255, 255, 255, 0);
+  padding: 0 1rem;
+  color: white;
+  font-weight: 600;
+}
+.innerHtml figure.logistics-table tr:nth-child(n+3):nth-child(-n+5) td:nth-child(1) {
+  background-color: #2262a5;
+  border: 1px solid rgba(255, 255, 255, 0);
+  padding: 0 1rem;
+  color: white;
+  font-weight: 600;
+}
+
+/* RPP */
+
+.innerHtml .rpp {
+  background-color: #f7f7f7;
+  padding: 2rem 3rem;
+  margin: 2rem 0 3rem 0;
+  border-radius: 10px;
+  border: 1px solid #e7e7e7;
+}
+/* .innerHtml .rpp p,
+.innerHtml .rpp li {
+  font-size: 0.9em;
+} */
+.innerHtml .rpp h2 {
+  padding-top: 0;
+  margin-bottom: 1.5rem;
+  font-size: 2em;
+  text-transform: uppercase;
+}
+
+.innerHtml .rpp .rpp-wrapper {
+  display: flex;
+  justify-content: start;
+  border-top: 1px dotted rgba(0, 0, 0, 0.3);
+  border-bottom: 1px dotted rgba(0, 0, 0, 0.3);
+  padding-top: 2.8rem;
+  padding-bottom: 1.5rem;
+  margin-bottom: 2rem;
+  margin-top: 2rem;
+}
+.innerHtml .rpp .rpp-text {
+  width: 100%;
+  padding-left: 2rem;
+}
+.innerHtml .rpp .rpp-image img {
+  width: 200px;
+  margin-bottom: 2rem;
+}
+@media only screen and (max-width: 640px) {
+  .innerHtml .rpp .rpp-image img {
+    width: 100%;
+    padding: 0 2rem;
+  }
+  .innerHtml .rpp {
+    padding: 1rem 1.5rem;
+  }
+  .innerHtml .rpp .rpp-text {
+    padding-left: 0;
+    text-align: center;
+  }  
+  .innerHtml .rpp .rpp-wrapper {
+    flex-direction: column;
+  }  
+}
+.innerHtml figure {
+  width: 100%;
+  /* max-width: 200px; */
+}
+.innerHtml .rpp ol {
+  margin-left: 1rem;
+}
+
+/* Styles for products */
+
+.innerHtml.products li {
+  padding: .1em 0;
+}
+.innerHtml.products p {
+  margin-bottom: 0rem;
+}
+.innerHtml.products h5 {
+  padding: 1.7em 0 .7em 0;
+}
+/* COLUMNS 2X with images */
+
+.innerHtml .col-2x-wrapper {
+  display: flex;
+}
+.innerHtml .col-2x-wrapper .col {
+  width: 50%;
+  /* font-size: 0.9em; */
+}
+.innerHtml .col-2x-wrapper .col:first-child {
+  padding-right: 1rem;
+}
+.innerHtml .col-2x-wrapper .col:last-child {
+  padding-left: 1rem;
+}
+
+.innerHtml .col-2x-wrapper .col h1,
+.innerHtml .col-2x-wrapper .col h2,
+.innerHtml .col-2x-wrapper .col h3,
+.innerHtml .col-2x-wrapper .col h4,
+.innerHtml .col-2x-wrapper .col h5
+{
+  padding: 0 0 0.2em 0;
+}
+
+@media only screen and (max-width: 768px) {
+  .innerHtml .col-2x-wrapper {
+  flex-direction: column;
+  }
+  .innerHtml .col-2x-wrapper .col {
+    width: 100%;
+  }
+  .innerHtml .col-2x-wrapper .col:first-child {
+    padding-right: 0;
+  }
+  .innerHtml .col-2x-wrapper .col:last-child {
+    padding-left: 0;
+  }
+  .innerHtml .col-2x-wrapper .col:last-child h3 {
+    padding: 1.2em 0 0.5em 0;
+  }
+}
+
+/* COLUMNS 3X with images */
+
+.innerHtml .col-3x-wrapper {
+  display: flex;
+  flex-direction: row;
+}
+.innerHtml .col-3x-wrapper .col {
+  width: 33.333%;
+  text-align: center;
+  padding: 0 2rem;
+  /* font-size: 0.9em; */
+}
+.innerHtml .col-3x-wrapper p {
+  margin-bottom: 0rem;
+}
+
+.innerHtml .col-3x-wrapper figure {
+  margin: 0 auto;
+}
+
+.innerHtml .col-3x-wrapper figure img {
+  width: 100%;
+  max-width: 180px;
+  padding: 0;
+}
+.innerHtml .col-3x-wrapper ul {
+  margin-left: 1em;
+}
+
+.innerHtml .col-3x-wrapper li {
+  position: relative;
+  margin-left: .4em;
+}
+
+.innerHtml .col-3x-wrapper li::before {
+  position: absolute;
+  left: -0.8em;
+  content: "•";
+  margin-right: 0.4em;
+  color: #678d20;
+  font-size: 1.25em;
+}
+@media only screen and (max-width: 768px) {
+  .innerHtml .col-3x-wrapper {
+  flex-direction: column;
+  }
+  .innerHtml .col-3x-wrapper .col {
+    width: 100%;
+  }
+}
+
+.innerHtml.textCard h2 {
+  font-size: 2.1rem;
+  padding-top: 0;
+  padding-bottom: 1rem;
+  line-height: 2.8rem;
+}
+
+.innerHtml.textCard p {
+  color: #2e2e33;
+  font-size: .85em;
+}
+
+/* PRIVACY AND POLICY */
+.innerHtml.privacy-policy ol,
+.innerHtml.privacy-policy ol li,
+.innerHtml.privacy-policy ul,
+.innerHtml.privacy-policy ul li,
+.innerHtml.cookie-policy ol,
+.innerHtml.cookie-policy ol li,
+.innerHtml.cookie-policy ul,
+.innerHtml.cookie-policy ul li
+{
+  margin-left: 0;
+}
+.innerHtml.privacy-policy li,
+.innerHtml.cookie-policy li
+{
+  /* margin-left: 2rem; */
+  padding: .3em 0;
+}
+.innerHtml.privacy-policy p:first-child {
+  margin-bottom: 0rem;
+}
+
+.innerHtml.privacy-policy li:before,
+.innerHtml.cookie-policy li:before
+{
+  display: none;
+}
+/* .innerHtml.privacy-policy ul.list li,
+.innerHtml.cookie-policy ul.list li
+{
+  margin-left: 1rem;
+} */
+.innerHtml.privacy-policy ul.list li li,
+.innerHtml.cookie-policy ul.list li li
+{
+  margin-left: 1rem;
+}
+.innerHtml.privacy-policy ul.list li li li,
+.innerHtml.cookie-policy ul.list li li li
+{
+  margin-left: 1rem;
+}
+.innerHtml.cookie-policy .table-wrapper {
+  width: 100%;
+  margin: 2rem 0;
+  overflow: auto;
+}
+.innerHtml.cookie-policy table {
+  width: 100%;
+  min-width: 500px;
+  border: 1px solid #000000;
+  font-size: 0.85em;
+}
+.innerHtml.cookie-policy table td,
+.innerHtml.cookie-policy table th
+{
+  padding: .3em .7em;
+  min-width: 150px;
+}
+.innerHtml.cookie-policy table tr td {
+  border-right: 1px dotted rgba(0, 0, 0, 0.8);
+}
+.innerHtml.cookie-policy table tr td:first-child {
+  font-weight: 600;
+}
+.innerHtml.cookie-policy table tr td:last-child {
+  border: none;
+}
+.innerHtml.cookie-policy table thead tr th {
+  background-color: #000000;
+  text-align: left;
+}
+
+.innerHtml.cookie-policy table thead tr th {
+  background: #000000;
+  color: #ffffff;
+}
+.innerHtml.cookie-policy table tr:nth-of-type(odd){
+  background-color: rgba(0, 0, 0, 0.03);
+}
+
+
+/* Styles for LOGISTICS */
+.innerHtml.logistics figure {
+  margin: 3rem 0;
+}
+
+
+.innerHtml.logistics .table-wrapper {
+  width: 100%;
+  overflow: auto;
+}
+.innerHtml.logistics table {
+  width: 100%;
+  min-width: 700px;
+}
+
+
+
+/* .innerHtml.logistics ul.split-to-columns {
+  -moz-column-count: 4;
+  -moz-column-gap: 20px;
+  -webkit-column-count: 4;
+  -webkit-column-gap: 20px;
+  column-count: 4;
+  column-gap: 20px;
+} */
+
+.innerHtml.logistics ul li {
+  padding: .1em 0;
+}
+
+/* PAGE */
+
+.innerHtml.pageContent p {
+  margin-bottom: 1.5rem;
+  padding-right: 1rem;
+}
+
+/* ORGANICS PAGE */
+.innerHtml.organics.humic-description ul li {
+  padding: 0 0 1em 0;
+}
+.innerHtml.organics.efficiency ul {
+  font-size: .9em;
+  line-height: 1.5em;
+  display: flex;
+  flex-direction: row;
+  margin-left: 0;
+}
+.innerHtml.organics.efficiency ul li {
+  padding-right: 1.2rem;
+}
+.innerHtml.organics.efficiency ul li:last-child {
+  padding-right: 0;
+}
+.innerHtml.organics.efficiency ul li:before {
+  display: none;
+}
+.innerHtml.organics.usage {
+  font-size: .9em;
+}
+.innerHtml.organics.usage p {
+  margin-bottom: 0rem;
+}
+@media only screen and (max-width: 768px) {
+  .innerHtml.organics.efficiency ul {
+    flex-direction: column;
+  } 
+  .innerHtml.organics.usage {
+    font-size: 1em;
+  }
+}
+.innerHtml.organics.review .review-wrapper {
+  display: flex;
+  flex-direction: row;
+  margin-top: 1.5rem;
+}
+.innerHtml.organics.review .review-wrapper .company {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  min-width: 20%;
+  margin: 0 1em;
+}
+.innerHtml.organics.review .review-wrapper .company .name {
+  font-size: 1em;
+  margin-top: 1.5em;
+  line-height: 1.3em;
+}
+
+.innerHtml.organics.review .review-wrapper .review {
+  padding-left: 25px;
+}
+.innerHtml.organics.review .review-wrapper ul{
+  font-size: .9em;
+  margin-left: 0;
+}
+.innerHtml.organics.review .review-wrapper ul li {
+  padding: 0 0 2em 0;
+}
+.innerHtml.organics.review .review-wrapper ul li:before {
+  display: none;
+}
+.innerHtml.organics.review .review-wrapper img {
+  width: 152px;
+}
+@media only screen and (max-width: 768px) {
+  .innerHtml.organics.review .review-wrapper {
+    flex-direction: column;
+  }
+  .innerHtml.organics.review .review-wrapper .review {
+    margin-top: 2.5rem;
+    padding-left: 0px;
+  }
+  .innerHtml.organics.review .review-wrapper .review {
+    text-align: center;
+  }
+  .innerHtml.organics.review .review-wrapper .mob-new-line {
+    display: block;
+  }
+}
