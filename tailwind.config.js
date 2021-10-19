@@ -10,6 +10,7 @@ module.exports = {
       backgroundImage: (theme) => ({
         "img-green-vawes": "url('/green-bg.jpg')",
         "img-dark-vawes": "url('/gray-bg.png')",
+        "img-dark-vawes-2": "url('/gray-bg-2.png')",
       }),
       transitionProperty: {
         height: "height",

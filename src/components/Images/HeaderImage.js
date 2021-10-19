@@ -7,7 +7,7 @@ import Date from "../../components/Date";
 import { getImageBySize, shrinkTextLength } from "../../utils/miscellaneous";
 import { imageOptions } from "../../utils/page-options";
 
-export default function HeaderImage({ title, image, date }) {
+export default function HeaderImage({ title, image, date, paragraph }) {
   if (isEmpty(image)) {
     return <div className="bg-red-400 text-white">No featured image found</div>;
   }
@@ -27,15 +27,15 @@ export default function HeaderImage({ title, image, date }) {
 
       <span className="absolute w-full h-full opacity-50 bg-black" />
       <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 max-w-screen-lg text-center flex flex-col items-center justify-center w-full h-64 px-8">
-        <h1
-          className={
-            "font-semibold leading-snug text-5xl text-white pb-6"
-          }
-        >
+        <h1 className={"font-semibold leading-snug text-5xl text-white pb-6"}>
           {title}
         </h1>
         {/* <div className="mt-4 h-1 w-20 bg-white rounded-full"></div> */}
-        {date && <Date date={date} />}
+        {paragraph ? (
+          <p className="text-white text-sm pb-6">{paragraph}</p>
+        ) : date ? (
+          <Date date={date} classnames="text-white text-sm pb-6" />
+        ) : null}
       </div>
     </section>
   );

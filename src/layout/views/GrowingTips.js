@@ -37,17 +37,20 @@ export default function Blog({
           >
             {!loading && !isEmpty(growingTips?.edges) ? (
               growingTips?.edges.map(({ node }) => (
-                <ImageCard
-                  key={node.id}
-                  // classes={"w-full md:w-1/2 xl:w-1/3"}
-                  title={node?.title}
-                  titleTextSize={"sm"}
-                  titleLength={60}
-                  date={node?.date}
-                  image={node?.acfFeaturedImage}
-                  uri={node?.uri}
-                  slug={node?.slug}
-                />
+                <>
+                  <ImageCard
+                    key={node.id}
+                    // classes={"w-full md:w-1/2 xl:w-1/3"}
+                    title={node?.title}
+                    titleTextSize={"sm"}
+                    titleLength={60}
+                    // date={node?.date}
+                    paragraph={node?.acfGrowingTipsParagraph?.paragraph}
+                    image={node?.acfFeaturedImage}
+                    uri={node?.uri}
+                    slug={node?.slug}
+                  />
+                </>
               ))
             ) : (
               <div className="absolute flex items-center w-full h-full">

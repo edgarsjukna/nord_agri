@@ -1,5 +1,3 @@
-
-
 export const seo = `
 seo {
   breadcrumbs {
@@ -52,7 +50,6 @@ export const categoriesToShowInSlider = `
   }
 `;
 
-
 export const menu = `
   id
   label
@@ -69,7 +66,6 @@ export const pageAndPost = `
   ${acfThumbnails}
   ${seo}
 `;
-
 
 export const menus = `
   headerMenu: menuItems(where: {language: $menuLanguage, location: HEADER, parentId: "0"}) {
@@ -116,7 +112,7 @@ export const languages = `
     name
     slug
   }
-`
+`;
 
 // export const postACF = `
 //   acf {
@@ -139,9 +135,7 @@ export const page = `
       ...seoFragment
     }
   }
-`
-
-
+`;
 
 export const post = `
   post: postBy(slug: $slug) {
@@ -154,7 +148,7 @@ export const post = `
     }
     ${acfThumbnails}
   }
-`
+`;
 
 export const posts = `
   posts: posts( first: 20 where: {language: $filterByLanguage, orderby: { field: DATE, order: DESC }, status: PUBLISH }) {
@@ -169,7 +163,7 @@ export const posts = `
       }
     }
   }
-`
+`;
 export const seoFragment = `
   fragment seoFragment on PostTypeSEO {
     breadcrumbs {
@@ -198,7 +192,6 @@ export const seoFragment = `
   }
 `;
 
-
 export const childrenProducts = `
   products: page(id: $uri, idType: URI) {
     title
@@ -221,7 +214,7 @@ export const childrenProducts = `
       }
     }
   }
-`
+`;
 
 export const growingTips = `
   growingTips: growingTips( first: 20, where: {status: PUBLISH, language: $filterByLanguage }) {
@@ -233,6 +226,9 @@ export const growingTips = `
         slug
         uri
         content
+        acfGrowingTipsParagraph {
+          paragraph
+        }
         ${acfThumbnails}
         categories {
           nodes {
@@ -251,7 +247,7 @@ export const growingTips = `
       }
     }
   }
-`
+`;
 
 export const news = `
   news: news( first: 20 where: {language: $filterByLanguage, status: PUBLISH }) {
@@ -267,7 +263,7 @@ export const news = `
       }
     }
   }
-`
+`;
 
 export const tags = `
   tags: tags {
@@ -277,7 +273,7 @@ export const tags = `
       name
     }
   }
-`
+`;
 
 export const categories = `
   categories {

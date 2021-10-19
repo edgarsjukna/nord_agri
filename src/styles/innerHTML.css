@@ -23,6 +23,7 @@
   padding-top: 0;
 }
 .innerHtml h3 {
+  color: #678d20;
   font-size: 1.5em;
   padding: 1.2em 0 0.5em 0;
 }
@@ -64,6 +65,16 @@
   width: 100%;
   margin: 0 auto;
 }
+
+/* ABOUT US */
+
+.innerHtml .enthustiastic_innovation {
+  margin-top: 3.2rem;
+  padding-top: 3.2rem;
+  border-top: 1px solid #e7e7e7;
+}
+
+
 /* LOGISTICS TABLE */
 .innerHtml figure.logistics-table table {
   margin: 2rem 0;
@@ -101,23 +112,23 @@
   min-width: 100px;
   padding: .7rem .5rem;
 }
-.innerHtml figure.logistics-table thead th:nth-child(2) {
-  border-radius: 8px 0 0 0;
-}
-.innerHtml figure.logistics-table thead th:last-child {
-  border-radius: 0 8px 0 0;
-}
+/* .innerHtml figure.logistics-table thead th:nth-child(2) { */
+  /* border-radius: 8px 0 0 0; */
+/* } */
+/* .innerHtml figure.logistics-table thead th:last-child { */
+  /* border-radius: 0 8px 0 0; */
+/* } */
 
 .innerHtml figure.logistics-table thead th:nth-child(1) {
   border-left-color: #FFFFFF;
   background-color: #FFFFFF;
 }
-.innerHtml figure.logistics-table tr:nth-child(1) td:nth-child(1) {
-  border-radius: 8px 0 0 0;
-}
-.innerHtml figure.logistics-table tr:nth-child(5) td:nth-child(1) {
-  border-radius: 0 0 0 8px;
-}
+/* .innerHtml figure.logistics-table tr:nth-child(1) td:nth-child(1) { */
+  /* border-radius: 8px 0 0 0; */
+/* } */
+/* .innerHtml figure.logistics-table tr:nth-child(5) td:nth-child(1) { */
+  /* border-radius: 0 0 0 8px; */
+/* } */
 
 .innerHtml figure.logistics-table tr:nth-child(1) td:nth-child(1) {
   background-color: #6bac1a;
@@ -144,16 +155,11 @@
 /* RPP */
 
 .innerHtml .rpp {
-  background-color: #f7f7f7;
-  padding: 2rem 3rem;
-  margin: 2rem 0 3rem 0;
-  border-radius: 10px;
-  border: 1px solid #e7e7e7;
+  margin: 4rem 0;
+  /* padding: 2rem 3rem; */
+  /* margin: 2rem 0 3rem 0; */
+  /* border: 1px solid #e7e7e7; */
 }
-/* .innerHtml .rpp p,
-.innerHtml .rpp li {
-  font-size: 0.9em;
-} */
 .innerHtml .rpp h2 {
   padding-top: 0;
   margin-bottom: 1.5rem;
@@ -164,21 +170,42 @@
 .innerHtml .rpp .rpp-wrapper {
   display: flex;
   justify-content: start;
-  border-top: 1px dotted rgba(0, 0, 0, 0.3);
-  border-bottom: 1px dotted rgba(0, 0, 0, 0.3);
-  padding-top: 2.8rem;
-  padding-bottom: 1.5rem;
-  margin-bottom: 2rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  padding-top: 1.8rem;
+  padding-bottom: 0.5rem;
   margin-top: 2rem;
+  margin-bottom: 1.5rem;
 }
 .innerHtml .rpp .rpp-text {
   width: 100%;
   padding-left: 2rem;
+  font-size: 0.9em;
 }
 .innerHtml .rpp .rpp-image img {
-  width: 200px;
+  width: 300px;
   margin-bottom: 2rem;
 }
+
+/* sustainability */
+
+.innerHtml .sustainability h3 {
+  color: #678d20;
+  font-size: 1.6em;
+}
+
+.innerHtml .sustainability {
+  background-image: url("/bg-abstract-1.svg");
+  background-position: center;
+  background-size: cover;
+  padding: 1rem 3.5rem 3rem 3.5rem;
+  margin: 3rem 0 4.5rem 0;
+  border: 2px solid #678d20;
+  /* font-size: 1.4rem; */
+}
+
+/* Medai quetry */
+
 @media only screen and (max-width: 640px) {
   .innerHtml .rpp .rpp-image img {
     width: 100%;
@@ -266,7 +293,7 @@
 .innerHtml .col-3x-wrapper .col {
   width: 33.333%;
   text-align: center;
-  padding: 0 2rem;
+  padding: 0 2rem 0 0;
   /* font-size: 0.9em; */
 }
 .innerHtml .col-3x-wrapper p {
@@ -277,10 +304,15 @@
   margin: 0 auto;
 }
 
-.innerHtml .col-3x-wrapper figure img {
+.innerHtml .col-3x-wrapper figure img,
+.innerHtml .col-2x-wrapper figure img
+{
   width: 100%;
-  max-width: 180px;
+  height: 130px;
   padding: 0;
+  margin: 1rem 0;
+  /* max-width: 110px; */
+  /* margin: 0; */
 }
 .innerHtml .col-3x-wrapper ul {
   margin-left: 1em;
@@ -431,6 +463,8 @@
 .innerHtml.logistics ul li {
   padding: .1em 0;
 }
+
+
 
 /* PAGE */
 

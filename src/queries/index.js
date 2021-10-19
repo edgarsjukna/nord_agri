@@ -1,5 +1,17 @@
 import { gql } from "@apollo/client";
-import { page, growingTips, news, menus, languages, seoFragment, childrenProducts, tags, categories, categoriesToShowInSlider, acfThumbnails } from "./fragments";
+import {
+  page,
+  growingTips,
+  news,
+  menus,
+  languages,
+  seoFragment,
+  childrenProducts,
+  tags,
+  categories,
+  categoriesToShowInSlider,
+  acfThumbnails,
+} from "./fragments";
 import { slugs } from "../../src/utils/slugs";
 
 // HOME ***
@@ -333,7 +345,10 @@ export const GET_PRODUCTS_CATEGORIES = gql`
 `;
 
 export const GET_PARRENT_TRANSLATION_URI = gql`
-  query GET_PARRENT_TRANSLATION_URI($uri: ID!, $contentLanguage: LanguageCodeEnum!) {
+  query GET_PARRENT_TRANSLATION_URI(
+    $uri: ID!
+    $contentLanguage: LanguageCodeEnum!
+  ) {
     parentPageTranslationURI: page(id: $uri, idType: URI) {
       translation(language: $contentLanguage) {
         uri
@@ -489,8 +504,6 @@ export const GET_ORGANICS_PAGE = gql`
   ${seoFragment}
 `;
 
-
-
 // GROWING TIPS ***
 
 export const GET_GROWING_TIPS = gql`
@@ -506,7 +519,6 @@ export const GET_GROWING_TIPS = gql`
   ${seoFragment}
 `;
 
-
 export const GET_GROWING_TIPS_FILTER = gql`
   query GET_GROWING_TIPS_FILTER(
     $categories: String
@@ -521,6 +533,9 @@ export const GET_GROWING_TIPS_FILTER = gql`
           slug
           uri
           content
+        acfGrowingTipsParagraph {
+          paragraph
+        }
           ${acfThumbnails}
           categories {
             nodes {
@@ -557,6 +572,9 @@ export const GET_GROWING_TIP_ARTICLE = gql`
       content
       seo {
         ...seoFragment
+      }
+      acfGrowingTipsParagraph {
+        paragraph
       }
       translation(language: $contentLanguage) {
         title
@@ -621,13 +639,12 @@ export const GET_NEWS_ARTICLE = gql`
 export const GET_NEWS_SLUGS = gql`
   query GET_NEWS_SLUGS {
     news(first: 150) {
-        nodes {
-          slug
-        }
+      nodes {
+        slug
+      }
     }
   }
 `;
-
 
 export const GET_GROWING_TIPS_SLUGS = gql`
   query GET_GROWING_TIPS_SLUGS {
@@ -682,5 +699,3 @@ export const GET_PAGES_URI = gql`
     }
   }
 `;
-
-

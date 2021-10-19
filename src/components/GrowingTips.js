@@ -21,12 +21,13 @@ export default function GrowingTips({
 }) {
   return (
     <section className={cx(classnames ? classnames : "pt-10 pb-10")}>
-      <h1 className="text-center text-4xl font-semibold py-4">
+      <h1 className="text-center text-4xl font-semibold pt-4 pb-6">
         {translate(dictionary.growingTips)}
       </h1>
       {/* <div className="pb-8"> */}
       <Slides
         data={data}
+        paragraph
         parentSlug={slugs.growingTips.slug}
         showFeatured={showFeatured}
         slidesToShow={slidesToShow}

@@ -47,7 +47,8 @@ const Contacts = ({ page, news, growingTips }) => {
         <div className="flex flex-col lg:flex-row flex-wrap w-full">
           <div
             className={
-              "innerHtml pageContent grid grid-cols-1 grid-flow-row sm:grid-flow-col lg:grid-cols-1 lg:grid-flow-row grid-rows-5 lg:w-3/12"
+              "lg:pr-10 innerHtml pageContent grid lg:w-3/12"
+              // grid-cols-1 grid-flow-row sm:grid-flow-col lg:grid-cols-1 lg:grid-flow-row grid-rows-5
             }
             dangerouslySetInnerHTML={{
               __html: sanitize(__page?.content),

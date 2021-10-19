@@ -15,11 +15,11 @@ const PostView = ({ post, news, growingTips }) => {
   }
   // const router = useRouter();
   const __post = getTranslationIfExist(post);
-
   return (
     <>
       <HeaderImage
         title={__post?.title}
+        paragraph={post?.acfGrowingTipsParagraph?.paragraph}
         date={post?.date}
         image={post?.acfFeaturedImage}
         // size={imageOptions.header.size}

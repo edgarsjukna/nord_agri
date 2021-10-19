@@ -62,7 +62,7 @@ export default function NaturalPeat({ data }) {
         // size={imageOptions.header.size}
       />
       <FullWithFrame maxWidth={"max-w-screen-xl"}>
-        <article className={"text-sm  mx-auto leading-relaxed mb-6"}>
+        <article className={"text-sm mx-auto leading-relaxed mb-6"}>
           <div
             className="innerHtml text-base leading-relaxed"
             dangerouslySetInnerHTML={{

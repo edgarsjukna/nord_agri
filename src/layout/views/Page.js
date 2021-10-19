@@ -30,7 +30,8 @@ const Page = ({ page, news, growingTips, classnames }) => {
         <article className="mb-1 leading-relaxed pb-8">
           <div
             // className={innerHtmlStyles.innerHtml}
-            className={cx(classnames, "innerHtml text-sm leading-relaxed")}
+            style={{ fontSize: "0.95rem" }}
+            className={cx(classnames, "innerHtml  leading-relaxed")}
             dangerouslySetInnerHTML={{
               __html: sanitize(__page?.content),
             }}

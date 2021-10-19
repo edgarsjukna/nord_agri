@@ -1,7 +1,7 @@
 import Layout from "../src/layout";
 import ProductCategory from "../src/components/Images/ProductCategory";
 import CategoryTextBlock from "../src/components/Images/CategoryTextBlock";
-import ImageCard from "../src/components/Images/ImageCard";
+// import ImageCard from "../src/components/Images/ImageCard";
 import Video from "../src/components/Home/Video";
 import Social from "../src/components/Social";
 import client from "../src/utils/apollo-client";
@@ -10,7 +10,7 @@ import { dictionary } from "../src/translations";
 import { GET_HOME } from "../src/queries";
 import GrowingTips from "../src/components/GrowingTips";
 import LatestNews from "../src/components/LatestNews";
-import cx from "classnames";
+// import cx from "classnames";
 import FullWithFrame from "../src/layout/views/full-width-frame";
 
 export default function Home({ data }) {
@@ -30,7 +30,11 @@ export default function Home({ data }) {
         <Video />
       </section>
 
-      <FullWithFrame maxWidth={"max-w-screen-xl"} topClasses={"mt-0"}>
+      <FullWithFrame
+        maxWidth={"max-w-screen-xl"}
+        topClasses={"mt-0"}
+        botClasses={"mb-14"}
+      >
         {/* <section className="px-8 lg:px-12"> */}
         <h1 className="text-center text-4xl font-semibold pt-8 lg:pt-2 pb-10">
           {translate(dictionary.naProducts)}
@@ -39,6 +43,7 @@ export default function Home({ data }) {
         <section className="grid grid-cols-2 gap-10 sm:gap-14">
           <ProductCategory data={data?.pageSubstrates} />
           <ProductCategory data={data?.pageHobbyPeat} />
+          <ProductCategory data={data?.pageNaturalPeat} />
           <CategoryTextBlock
             heading={"In Peat We Trust"}
             text={
@@ -46,7 +51,6 @@ export default function Home({ data }) {
             }
             imageUrl={"/chemical-bg.svg"}
           />
-          <ProductCategory data={data?.pageNaturalPeat} />
         </section>
       </FullWithFrame>
 
@@ -54,7 +58,7 @@ export default function Home({ data }) {
 
       <FullWithFrame
         maxWidth={"max-w-screen-xl"}
-        topClasses={"mt-0"}
+        topClasses={"mt-2"}
         botClasses={"mb-0"}
       >
         <section className="flex flex-col lg:flex-row justify-center gap-10 sm:gap-16 py-10 sm:pt-14 sm:pb-12">
@@ -67,14 +71,14 @@ export default function Home({ data }) {
         data={data.growingTips}
         showFeatured={true}
         slidesToShow={3}
-        classnames={"pt-10 pb-1"}
+        classnames={"pt-0 pb-1"}
       />
       <div className="bg-white">
         <LatestNews
           data={data.news}
           showFeatured={false}
           slidesToShow={4}
-          classnames={"pt-8 pb-4"}
+          classnames={"pt-6 pb-4"}
         />
       </div>
     </Layout>

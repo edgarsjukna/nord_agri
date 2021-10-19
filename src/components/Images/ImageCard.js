@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import Title from "../Title";
@@ -36,7 +36,11 @@ export default function ImageCard({
       <Link href={uri ? uri : `/${parentSlug}/${slug}`} className="select-none">
         <a>
           {/* flex flex-col w-full shadow-lg rounded-md bg-white duration-300 ease-in-out transform lg:hover:scale-105 lg:hover:shadow-2xl */}
-          <div className={cx("bg-na-gray-light-2 relative overflow-hidden duration-300 ease-in-out transition-transform transform xl:hover:scale-105")}>
+          <div
+            className={cx(
+              "bg-na-gray-light-2 relative overflow-hidden duration-300 ease-in-out transition-transform transform xl:hover:scale-105"
+            )}
+          >
             <div className={cx(loaded ? "opacity-100" : "opacity-0")}>
               <Image
                 className={"absolue"}
@@ -44,8 +48,8 @@ export default function ImageCard({
                 alt={title}
                 layout="responsive"
                 objectFit="cover"
-                width={width ? width : 600}
-                height={height ? height : 420}
+                width={width ? width : 630}
+                height={height ? height : 400}
                 priority={priority}
                 onLoad={handleLoad}
               />
@@ -53,18 +57,22 @@ export default function ImageCard({
               {/* <div className={cx(loaded && "bg-black opacity-30", "absolute w-full h-full bottom-0")} /> */}
 
               {/** TODO: remove parentSlug everywhere and pass uri */}
-              <div className="absolute w-full text-center bottom-5 left-1/2 transform -translate-x-1/2">
+              <div className="absolute w-full text-center bottom-0 left-0 right-0 ">
                 <Title
                   title={title}
                   size={titleTextSize}
                   titleLength={titleLength}
                 />
-                <Date date={date} />
-                {content && (
-                  <p className="text-white px-20 pb-6 pt-4 text-sm">
+
+                {paragraph ? (
+                  <p className="text-white px-6 pt-3 pb-5 text-sm leading-snug">
                     {paragraph}
-                    {/* {shrinkTextLength(content, 160)} */}
                   </p>
+                ) : (
+                  <Date
+                    date={date}
+                    classnames={"text-white px-6 pt-3 pb-5 text-sm "}
+                  />
                 )}
               </div>
             </div>
@@ -74,3 +82,10 @@ export default function ImageCard({
     </div>
   );
 }
+
+// {content && (
+//   <p className="text-white px-20 pb-6 pt-4 text-sm">
+//     {paragraph}
+//     {/* {shrinkTextLength(content, 160)} */}
+//   </p>
+// )}

@@ -22,6 +22,7 @@ export default function Slides({
   categoriesToShow,
   autoplay,
   removeItemBySlug,
+  paragraph,
 }) {
   if (isEmpty(data)) {
     return null;
@@ -117,7 +118,7 @@ export default function Slides({
         showFeatured && index === 0 ? (
           <Link key={node?.id} href={node?.uri}>
             <a>
-              <div className={"bg-na-gray-light-2 relative mt-2 mb-6"}>
+              <div className={"bg-na-gray-light-2 relative mt-4 mb-4"}>
                 <div
                   className={cx(
                     !featuredImageLoaded ? "opacity-0" : "opacity-100",
@@ -127,7 +128,13 @@ export default function Slides({
                   <div className="max-w-screen-lg absolute z-20 w-full text-center bottom-1 left-1/2 transform -translate-x-1/2 mb-3 lg:mb-10">
                     <div className="mb-4">
                       <Title title={node?.title} size={"lg"} />
-                      <Date date={node?.date} />
+                      {paragraph ? (
+                        <p className="text-white text-lg mt-4">
+                          {node?.acfGrowingTipsParagraph?.paragraph}
+                        </p>
+                      ) : (
+                        <Date date={node?.date} />
+                      )}
                     </div>
                   </div>
                   {/* <span className="rounded-md absolute z-10 w-full h-full opacity-70 bg-gradient-to-t from-black to-transparent"></span> */}
@@ -183,6 +190,7 @@ export default function Slides({
                       titleTextSize={"sm"}
                       titleLength={60}
                       date={node?.date}
+                      paragraph={node?.acfGrowingTipsParagraph?.paragraph}
                       image={node?.acfFeaturedImage}
                       // size={"thumbnail"}
                       parentSlug={parentSlug}

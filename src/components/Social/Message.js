@@ -6,7 +6,7 @@ export default function Message({ responseMsg, setResponseMsg }) {
     // message exists. Display the message and hide after 5 secs
     const timer = setTimeout(() => {
       setResponseMsg("");
-    }, 5000);
+    }, 4500);
     return () => clearTimeout(timer);
   }, [responseMsg]); // executes every time `message` changes. Adjust as needed
 

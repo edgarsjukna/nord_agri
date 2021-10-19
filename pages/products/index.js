@@ -11,13 +11,13 @@ import { isEmpty } from "lodash";
 import cx from "classnames";
 // import { imageOptions } from "../../src/utils/page-options";
 import FullWithFrame from "../../src/layout/views/full-width-frame";
+import ProductCategories from "../../src/components/ProductCategories";
+import CategoryTextBlock from "../../src/components/Images/CategoryTextBlock";
 
 export default function Products({ data }) {
   if (isEmpty(data)) {
     return <div>No data recaived</div>;
   }
-
-  console.log(data);
 
   const pageChildrens =
     !isEmpty(data?.pageChildrens?.children) &&
@@ -31,8 +31,17 @@ export default function Products({ data }) {
         image={data?.page?.acfFeaturedImage}
         // size={imageOptions.header.size}
       />
-      <FullWithFrame topClasses="mt-4">
-        <section className="flex flex-col lg:flex-row gap-12 pt-6 pb-10">
+      <FullWithFrame maxWidth={"max-w-screen-xl"}>
+        <ProductCategories data={data} columns={2} hideTextBlock>
+          <CategoryTextBlock
+            heading={"In Peat We Trust"}
+            text={
+              "Primis ullamcorper bibendum a dictum semper natoque scelerisque taciti eros cursus."
+            }
+            imageUrl={"/chemical-bg.svg"}
+          />
+        </ProductCategories>
+        {/* <section className="flex flex-col lg:flex-row gap-12 pt-6 pb-10">
           {pageChildrens &&
             pageChildrens.map((children, index) => (
               <ProductCategory
@@ -45,8 +54,7 @@ export default function Products({ data }) {
                 )}
               />
             ))}
-          {/* <ProductCategory data={data?.pageSubstrates} /> */}
-        </section>
+        </section> */}
       </FullWithFrame>
       <Social />
       <GrowingTips

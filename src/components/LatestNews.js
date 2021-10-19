@@ -21,7 +21,7 @@ export default function LatestNews({
 }) {
   return (
     <section className={cx(classnames ? classnames : "pt-10")}>
-      <h1 className="text-center text-4xl font-semibold py-4">
+      <h1 className="text-center text-4xl font-semibold pt-4 pb-6">
         {translate(dictionary.latestNews)}
       </h1>
       <Slides

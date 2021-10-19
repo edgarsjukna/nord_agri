@@ -12,6 +12,8 @@ import { isEmpty } from "lodash";
 export default function Post({ data }) {
   const router = useRouter();
 
+  console.log("21101514242110151424", data);
+
   if (router.isFallback && !data) {
     // TODO: learn Fallback & Blocking
     return null;
