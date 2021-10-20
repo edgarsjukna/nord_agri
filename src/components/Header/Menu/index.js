@@ -14,10 +14,10 @@ export default function Menu({ headerMenu, languages, slug }) {
   const { locale } = useRouter();
   const [stickyMenu, setStickyMenu] = useState(false);
   const [isMobile, setIsMobile] = useState(true);
-  
-    const mediaQuery = useMediaQuery({
-      query: "(max-width: 768px)",
-    });
+
+  const mediaQuery = useMediaQuery({
+    query: "(max-width: 970px)",
+  });
 
   useEffect(() => {
     setIsMobile(mediaQuery);

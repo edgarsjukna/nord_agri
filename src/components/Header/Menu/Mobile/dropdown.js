@@ -8,7 +8,10 @@ export default function MenuItems({ menuItems, slug, stickyMenu }) {
       <ul className="flex flex-col w-full mx-auto">
         {/* <HeaderLogo stickyMenu={stickyMenu} /> */}
         {menuItems.map((item, index) => (
-          <li  className={"group inline-block relative border-b last:border-b-0"} key={item?.node?.id}>
+          <li
+            className={"group inline-block relative border-b last:border-b-0"}
+            key={item?.node?.id}
+          >
             <Link href={item?.node?.path}>
               <a className="text-lg text-na-gray-dark pl-10 py-8 mr-24 flex items-center">
                 {item?.node?.label}

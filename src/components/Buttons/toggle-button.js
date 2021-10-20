@@ -19,7 +19,7 @@ export default function ToggleButton({ value, count, handleFilterCategories }) {
       value={value}
       onClick={handleActive}
       className={cx(
-        "flex items-center mx-1 lg:mx-0 py-2 text-sm lg:text-sm text-na-gray-dark focus:outline-none rounded-md cursor-pointer",
+        "flex items-center mx-2 lg:mx-0 py-2 text-sm lg:text-sm text-na-gray-dark focus:outline-none rounded-md cursor-pointer",
         !toggleFilter ? "" : "font-bold"
       )}
     >

@@ -24,7 +24,7 @@ export default function Blog({
   // translate page
   const __page = getTranslationIfExist(page);
 
-  console.log(2106210856, page?.acfFeaturedImage);
+  // console.log(2106210856, page?.acfFeaturedImage);
 
   return (
     <>

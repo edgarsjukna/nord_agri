@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import ProductCategory from "./Images/ProductCategory";
 import ProductTextBock from "./ProductTextBock";
 import cx from "classnames";
-import Button from "./Button";
+// import Button from "./Button";
 
 export default function ProductCategories({
   data,
@@ -38,7 +38,7 @@ export default function ProductCategories({
 
   return (
     // <section className="flex flex-wrap flex-col lg:flex-row justify-center px-9 md:px-9 lg:px-8 py-4 lg:py-6">
-    <section className={cx(gridStyle, "gap-6 sm:gap-10")}>
+    <section className={cx(gridStyle, "gap-10")}>
       {/* <ProductTextBock data={data?.page} classNames="flex 2xl:hidden w-full" /> */}
       {pageChildrens &&
         // pageChild?.id !== "cG9zdDozNDM=" &&

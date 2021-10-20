@@ -203,20 +203,25 @@
   border: 2px solid #678d20;
   /* font-size: 1.4rem; */
 }
+@media only screen and (max-width: 768px) {
+  .innerHtml .sustainability {
+    padding: 0.5rem 2.5rem 3rem 2.5rem;
+  }  
+}
 
 /* Medai quetry */
 
 @media only screen and (max-width: 640px) {
   .innerHtml .rpp .rpp-image img {
     width: 100%;
-    padding: 0 2rem;
+    padding: 0;
   }
   .innerHtml .rpp {
-    padding: 1rem 1.5rem;
+    padding: 0rem;
   }
   .innerHtml .rpp .rpp-text {
     padding-left: 0;
-    text-align: center;
+    text-align: left;
   }  
   .innerHtml .rpp .rpp-wrapper {
     flex-direction: column;
@@ -337,6 +342,7 @@
   }
   .innerHtml .col-3x-wrapper .col {
     width: 100%;
+    padding: 0 0 4rem 0;
   }
 }
 

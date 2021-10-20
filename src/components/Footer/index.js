@@ -24,7 +24,7 @@ export default function Footer({ footerMenu }) {
       "rounded-sm px-5 bg-white bg-opacity-5 placeholder-white placeholder-opacity-30 border border-white border-opacity-0 focus:border-opacity-20",
     lineTextInputClasses: "h-14 text-center xl:text-left xl:h-11",
     textInputClasses: "h-36 max-h-60 pt-4 text-center xl:text-left",
-    labelClasses: "mb-2 opacity-60",
+    labelClasses: "mb-4 md:mb-2 opacity-60",
     errorInputClasses: "border-red-600",
     errorTextClasses: "my-2 text-white-300 text-xs",
     buttonWrapper: "flex justify-start",
@@ -50,9 +50,15 @@ export default function Footer({ footerMenu }) {
               </a>
             </Link>
             <div className="w-full mt-4 mb-4">
-              <p>{translate(dictionary.phoneNumber)}</p>
-              <p>{translate(dictionary.officeAddress)}</p>
-              <p>{translate(dictionary.emailAddress)}</p>
+              <p className="pb-1">{translate(dictionary.phoneNumber)}</p>
+              <p className="pb-1">{translate(dictionary.officeAddress)}</p>
+              <Link href="/contacts#write">
+                <a target="_blank" className="block">
+                  <p className="pb-1">{translate(dictionary.emailAddress)}</p>
+                </a>
+              </Link>
+
+              {/* <p>{translate(dictionary.emailAddress)}</p> */}
             </div>
             <div className="flex flex-row justify-center xl:justify-start mb-14">
               <Link href="https://www.linkedin.com/company/nord-agri/">
@@ -87,7 +93,7 @@ export default function Footer({ footerMenu }) {
               ) : (
                 footerMenu?.edges.map((item) => (
                   <React.Fragment key={item?.node?.id}>
-                    <li className="block mb-1">
+                    <li className="block mb-4">
                       <Link href={item?.node?.path}>
                         <a className="opacity-60 hover:opacity-100 transition-opacity duration-200">
                           {item?.node?.label}
@@ -96,7 +102,7 @@ export default function Footer({ footerMenu }) {
                     </li>
                     {!isEmpty(item?.node?.childItems?.edges) &&
                       item?.node?.childItems?.edges.map((childItem) => (
-                        <li key={childItem?.node?.id} className="block mb-1">
+                        <li key={childItem?.node?.id} className="block mb-4">
                           <Link href={childItem?.node?.path}>
                             <a className="opacity-60 hover:opacity-100 transition-opacity duration-200">
                               {childItem?.node?.label}

@@ -80,13 +80,6 @@ export default function ContactForm({ styles }) {
         });
   };
 
-  // const allInputClasses =
-  //   "border border-gray-300 focus:border-gray-700 rounded-md px-5";
-  // const lineTextInputClasses = "h-14";
-  // const textInputClasses = "h-40 max-h-60 pt-4";
-  // const labelClasses = "mb-4 font-bold";
-  // const errorInputClasses = "border-red-600 focus:border-red-600";
-  // const errorTextClasses = "my-2 text-red-600 text-xs";
   return (
     <div>
       {/* Notification */}
@@ -99,7 +92,7 @@ export default function ContactForm({ styles }) {
       <form onSubmit={handleSubmit(onSubmit)} className={"flex flex-col"}>
         <div className="flex flex-wrap">
           {/* Field "Name" */}
-          <div className="flex flex-col relative w-full md:w-4/12 md:pr-4 pb-6 md:pb-0">
+          <div className="flex flex-col relative w-full md:w-4/12 md:pr-4 pb-3 md:pb-0">
             <label className={styles.labelClasses}>Name:</label>
             <input
               {...register("contactName", {
@@ -126,7 +119,7 @@ export default function ContactForm({ styles }) {
           </div>
 
           {/* Field "Email" */}
-          <div className="flex flex-col relative w-full md:w-4/12 md:px-4 pb-6 md:pb-0">
+          <div className="flex flex-col relative w-full md:w-4/12 md:px-4 pb-3 md:pb-0">
             <label className={styles.labelClasses}>Email:</label>
             <input
               {...register("contactEmail", {
@@ -156,7 +149,7 @@ export default function ContactForm({ styles }) {
 
           {/* Field "Phone" */}
 
-          <div className="flex flex-col relative w-full md:w-4/12 md:pl-4 pb-6 md:pb-0">
+          <div className="flex flex-col relative w-full md:w-4/12 md:pl-4 pb-3 md:pb-0">
             <label className={styles.labelClasses}>Phone:</label>
             <input
               {...register("contactPhone", {

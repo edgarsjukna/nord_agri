@@ -13,10 +13,10 @@ import SubscribeForm from "./SubscribeForm";
 export default function Social() {
   return (
     <section className={"w-full"}>
-      <div className="bg-na-gray-dark bg-top bg-opacity-50 bg-img-green-vawes text-white w-full text-center px-6">
-        <div className="pt-6 pb-7">
-          <h2>Join our newsletter</h2>
-          <p className="text-sm mt-2">
+      <div className="bg-na-gray-dark bg-top bg-opacity-50 bg-img-green-vawes text-white w-full text-center px-10">
+        <div className="pt-6 pb-8">
+          <h2 className="leading-tight my-6">Join our newsletter</h2>
+          <p className="text-sm mt-3">
             Subscribe to our newsletter to receive news, updates and product
             announcements!
           </p>

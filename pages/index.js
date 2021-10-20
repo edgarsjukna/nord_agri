@@ -40,7 +40,7 @@ export default function Home({ data }) {
           {translate(dictionary.naProducts)}
         </h1>
         {/* <section className="flex flex-col lg:flex-row justify-center px-9 md:px-7 lg:px-8 pt-4 lg:pt-3"> */}
-        <section className="grid grid-cols-2 gap-10 sm:gap-14">
+        <section className="grid lg:grid-cols-2 gap-10 sm:gap-14">
           <ProductCategory data={data?.pageSubstrates} />
           <ProductCategory data={data?.pageHobbyPeat} />
           <ProductCategory data={data?.pageNaturalPeat} />

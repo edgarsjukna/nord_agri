@@ -27,7 +27,7 @@ const MenuItemsMobile = ({ menuItems, stickyMenu, slug }) => {
       className={cx(
         stickyMenu && "bg-white",
         showMenu && "bg-white overflow-auto h-screen",
-        "fixed z-20 right-1/2 transform translate-x-1/2 top-0 w-full font-semibold"
+        "fixed z-20 right-0 left-0 top-0 w-full font-semibold"
       )}
     >
       <div
@@ -56,7 +56,11 @@ const MenuItemsMobile = ({ menuItems, stickyMenu, slug }) => {
             </a>
           </Link>
         </div>
-        <ToggleShowButton showMenu={showMenu} toggleMenu={toggleMenu} stickyMenu={stickyMenu} />
+        <ToggleShowButton
+          showMenu={showMenu}
+          toggleMenu={toggleMenu}
+          stickyMenu={stickyMenu}
+        />
       </div>
       {showMenu && (
         <Dropdown menuItems={menuItems} stickyMenu={stickyMenu} slug={slug} />

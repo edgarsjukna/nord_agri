@@ -67,7 +67,7 @@ export default function Subscribe() {
       {/* Message has been send */}
       <Message responseMsg={responseMsg} setResponseMsg={setResponseMsg} />
       {!responseMsg && (
-        <div className="flex justify-center ">
+        <div className="flex justify-center flex-col sm:flex-row">
           <input
             {...register("subscribeEmail", {
               required: "* Please enter your email",
@@ -76,7 +76,7 @@ export default function Subscribe() {
                 message: "* Entered value does not match email format",
               },
             })}
-            className="rounded-l-md pl-4 text-na-gray-dark w-full max-w-md"
+            className="mb-5 sm:mb-0 rounded-sm sm:rounded-r-none sm:pl-4 text-na-gray-dark w-full sm:max-w-md h-12 text-center sm:text-left sm:h-auto"
             placeholder="Enter your email"
             onChange={(e) => {
               const value = { ...data, subscribeEmail: e.target.value };
@@ -85,7 +85,7 @@ export default function Subscribe() {
           />
           <button
             style={{ backgroundColor: "#1f381a" }}
-            className="rounded-r-md text-white  text-sm font-semibold px-8 py-3 uppercase "
+            className="mx-auto sm:mx-0 rounded-full sm:rounded-r-none text-white  text-sm font-semibold px-8 py-3 uppercase "
             type="submit"
           >
             {!loading ? (
