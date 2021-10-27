@@ -43,8 +43,14 @@ const Contacts = ({ page, news, growingTips }) => {
         image={page?.acfFeaturedImage}
         // size={imageOptions.header.size}
       />
-      <FullWithFrame maxWidth={"max-w-screen-xl"}>
-        <div className="flex flex-col lg:flex-row flex-wrap w-full">
+      <FullWithFrame maxWidth={"max-w-screen-xl"} botClasses="pb-0 lg:pb-6">
+        <div id="write" className="w-full pb-10 lg:pb-14">
+          <h2 className="text-center text-4xl font-semibold lg:mt-0 mb-12">
+            Write Us
+          </h2>
+          <ContactForm styles={contactFormStyles} />
+        </div>
+        <div className="flex flex-col lg:flex-row flex-wrap w-full lg:mb-8">
           <div
             className={
               "lg:pr-10 innerHtml pageContent grid lg:w-3/12"
@@ -55,16 +61,9 @@ const Contacts = ({ page, news, growingTips }) => {
             }}
           />
           <div className="relative w-full h-screen lg:h-auto lg:w-9/12">
-            <div className="absolute h-full w-screen lg:w-full -ml-9 lg:ml-0 pt-2 pb-5">
+            <div className="absolute h-full w-screen lg:w-full -ml-9 lg:ml-0 pt-2">
               <LoacationMap />
             </div>
-          </div>
-
-          <div id="write" className="w-full pt-0 lg:pt-10 pb-10 lg:pb-14">
-            <h2 className="text-center text-4xl font-semibold mt-6 lg:mt-0 mb-12">
-              Write Us
-            </h2>
-            <ContactForm styles={contactFormStyles} />
           </div>
         </div>
       </FullWithFrame>

@@ -118,7 +118,7 @@ export default function Slides({
         showFeatured && index === 0 ? (
           <Link key={node?.id} href={node?.uri}>
             <a>
-              <div className={"bg-na-gray-light-2 relative mt-4 mb-4"}>
+              <div className={"bg-na-gray-light-2 relative mt-4 mb-6"}>
                 <div
                   className={cx(
                     !featuredImageLoaded ? "opacity-0" : "opacity-100",
@@ -148,7 +148,7 @@ export default function Slides({
                     layout="responsive"
                     width={1920}
                     height={650}
-                    priority={true}
+                    priority
                   />
                 </div>
                 <div className="block sm:hidden">
@@ -160,7 +160,7 @@ export default function Slides({
                     layout="responsive"
                     width={650}
                     height={650}
-                    priority={true}
+                    priority
                   />
                 </div>
               </div>

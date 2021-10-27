@@ -3,7 +3,7 @@ import Image from "next/image";
 import { isEmpty } from "lodash";
 import Title from "../Title";
 import { getImageBySize } from "../../utils/miscellaneous";
-import cx from "classnames";
+// import cx from "classnames";
 import { imageOptions } from "../../utils/page-options";
 
 export default function ThumbnailRowPeat({ title, slug, fractionSize, image }) {
@@ -12,7 +12,7 @@ export default function ThumbnailRowPeat({ title, slug, fractionSize, image }) {
   }
 
   const size = imageOptions.rawPeat.size;
-  const priority = imageOptions.rawPeat.priority;
+  // const priority = imageOptions.rawPeat.priority;
 
   const [loaded, setLoaded] = useState(false);
   const handleLoad = () => setLoaded(true);
@@ -44,7 +44,7 @@ export default function ThumbnailRowPeat({ title, slug, fractionSize, image }) {
             objectFit="cover"
             width={600}
             height={300}
-            priority={priority}
+            priority
           />
         </div>
       </div>

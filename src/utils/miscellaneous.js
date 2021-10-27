@@ -14,7 +14,7 @@ export default function translate(text) {
 
 // Get translation from QUERY data ***
 
-export const getTranslationIfExist = content => {
+export const getTranslationIfExist = (content) => {
   const { locale, defaultLocale } = useRouter();
 
   // chack if content has translation & if is not default language
@@ -30,19 +30,21 @@ export const getTranslationIfExist = content => {
 // Limit text length ***
 
 export const shrinkTextLength = (inText, maxLength, remTags) => {
+  let text = inText;
+
+  // Remove HTML tags
+  if (remTags === undefined || remTags === true || remTags !== false) {
+    text = text.replace(/<[^>]*>/g, "");
+  }
+
   if (inText.length > maxLength && maxLength !== 0) {
-    let text = inText;
-    // Remove HTML tags
-    if (remTags === undefined || remTags === true || remTags !== false) {
-      text = text.replace(/<[^>]+>/g, '');
-    }
     // Cut text
     text = text.substring(0, maxLength);
     // Remove fragment after space
     text = text.substring(0, text.lastIndexOf(" ") + 1) + "…";
     return text;
   }
-  return inText;
+  return text;
 };
 
 // Get image by size name from WP ***
@@ -54,7 +56,7 @@ export const getImageBySize = (image, size) => {
     // Set original image size
     src = image?.featuredImage?.sourceUrl;
   } else {
-    image?.featuredImage?.mediaDetails?.sizes.map(img => {
+    image?.featuredImage?.mediaDetails?.sizes.map((img) => {
       // Find by name and set image by size name
       if (img?.name === size) {
         src = img?.sourceUrl;
@@ -83,4 +85,3 @@ export const getImageBySize = (image, size) => {
 export const getSingularOrPluralText = (count, text) => {
   return 1 < count ? `${text}s` : text;
 };
-

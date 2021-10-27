@@ -29,7 +29,7 @@ export default function ImageCard({
   const handleLoad = () => setLoaded(true);
 
   const size = imageSize ? imageSize : imageOptions.imageCard.size;
-  const priority = imageOptions.imageCard.priority;
+  // const priority = imageOptions.imageCard.priority;
 
   return (
     <div className={`${classes}`}>
@@ -50,7 +50,7 @@ export default function ImageCard({
                 objectFit="cover"
                 width={width ? width : 630}
                 height={height ? height : 400}
-                priority={priority}
+                priority
                 onLoad={handleLoad}
               />
               {/* <div className={cx(loaded && "bg-gradient-to-t from-black opacity-0", "absolute w-full h-full bottom-0")} /> */}

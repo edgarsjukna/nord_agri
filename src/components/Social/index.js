@@ -15,7 +15,9 @@ export default function Social() {
     <section className={"w-full"}>
       <div className="bg-na-gray-dark bg-top bg-opacity-50 bg-img-green-vawes text-white w-full text-center px-10">
         <div className="pt-6 pb-8">
-          <h2 className="leading-tight my-6">Join our newsletter</h2>
+          <h2 className="text-5xl md:text-4xl leading-tight my-6">
+            Join our newsletter
+          </h2>
           <p className="text-sm mt-3">
             Subscribe to our newsletter to receive news, updates and product
             announcements!

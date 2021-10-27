@@ -33,10 +33,10 @@ export default function Home({ data }) {
       <FullWithFrame
         maxWidth={"max-w-screen-xl"}
         topClasses={"mt-0"}
-        botClasses={"mb-14"}
+        botClasses={"mb-16"}
       >
         {/* <section className="px-8 lg:px-12"> */}
-        <h1 className="text-center text-4xl font-semibold pt-8 lg:pt-2 pb-10">
+        <h1 className="text-center text-4xl font-semibold pt-8 lg:pt-6 pb-12">
           {translate(dictionary.naProducts)}
         </h1>
         {/* <section className="flex flex-col lg:flex-row justify-center px-9 md:px-7 lg:px-8 pt-4 lg:pt-3"> */}
@@ -45,10 +45,8 @@ export default function Home({ data }) {
           <ProductCategory data={data?.pageHobbyPeat} />
           <ProductCategory data={data?.pageNaturalPeat} />
           <CategoryTextBlock
-            heading={"In Peat We Trust"}
-            text={
-              "Primis ullamcorper bibendum a dictum semper natoque scelerisque taciti eros cursus."
-            }
+            heading={data?.page?.acf?.heading}
+            text={data?.page?.acf?.text}
             imageUrl={"/chemical-bg.svg"}
           />
         </section>
@@ -58,7 +56,7 @@ export default function Home({ data }) {
 
       <FullWithFrame
         maxWidth={"max-w-screen-xl"}
-        topClasses={"mt-2"}
+        topClasses={"mt-4"}
         botClasses={"mb-0"}
       >
         <section className="flex flex-col lg:flex-row justify-center gap-10 sm:gap-16 py-10 sm:pt-14 sm:pb-12">
@@ -78,7 +76,7 @@ export default function Home({ data }) {
           data={data.news}
           showFeatured={false}
           slidesToShow={4}
-          classnames={"pt-6 pb-4"}
+          classnames={"pt-4 pb-4"}
         />
       </div>
     </Layout>

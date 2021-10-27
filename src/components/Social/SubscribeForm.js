@@ -85,7 +85,7 @@ export default function Subscribe() {
           />
           <button
             style={{ backgroundColor: "#1f381a" }}
-            className="mx-auto sm:mx-0 rounded-full sm:rounded-r-none text-white  text-sm font-semibold px-8 py-3 uppercase "
+            className="mx-auto sm:mx-0 rounded-full sm:rounded-l-none sm:rounded-r-sm text-white  text-sm font-semibold px-8 py-3 uppercase "
             type="submit"
           >
             {!loading ? (

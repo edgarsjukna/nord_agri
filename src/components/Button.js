@@ -16,7 +16,7 @@ export default function Button({
           className={cx(
             // topClasses ? topClasses : "mt-6",
             // botClasses ? botClasses : "mb-6",
-            "rounded-full bg-na-green-dark text-white text-sm font-semibold px-8 py-3 uppercase m-6",
+            "rounded-sm bg-na-green-dark text-white text-sm font-semibold px-8 py-3 uppercase m-6",
             classNames && classNames
           )}
         >

@@ -2,19 +2,17 @@ import { useState } from "react";
 import Image from "next/image";
 import cx from "classnames";
 
-export default function SimpleImage({ src, alt, priority, width, height}) {
+export default function SimpleImage({ src, alt, width, height }) {
   // image loading
   const [loaded, setLoaded] = useState(false);
   const handleLoad = () => setLoaded(true);
 
   return (
     <div className="bg-na-gray-light overflow-hidden">
-      <div
-        className={cx( !loaded ? "opacity-0" : "opacity-100")}
-      >
+      <div className={cx(!loaded ? "opacity-0" : "opacity-100")}>
         <Image
           onLoad={handleLoad}
-          priority={priority}
+          priority
           src={src}
           alt={alt}
           layout="responsive"

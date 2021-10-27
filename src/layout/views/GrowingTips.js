@@ -33,7 +33,7 @@ export default function Blog({
         <div className={"flex flex-col lg:flex-row"}>
           <section
             // className={`relative transition-opacity duration-200 bg-opacity-100 w-full lg:w-4/5 flex flex-wrap order-2 lg:order-1`}
-            className={`relative lg:w-4/5 grid gap-8 grid-cols-1 mb-8 md:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4 order-2 lg:order-1`}
+            className={`relative lg:w-4/5 grid gap-8 grid-cols-1 mb-8 md:grid-cols-2 xl:grid-cols-3 order-2 lg:order-1`}
           >
             {!loading && !isEmpty(growingTips?.edges) ? (
               growingTips?.edges.map(({ node }) => (

@@ -13,7 +13,7 @@ export default function HeaderImage({ title, image, date, paragraph }) {
   }
 
   const size = imageOptions.header.size;
-  const priority = imageOptions.header.priority;
+  // const priority = imageOptions.header.priority;
 
   return (
     <section className={"h-96 relative bg-na-gray-dark"}>
@@ -22,7 +22,7 @@ export default function HeaderImage({ title, image, date, paragraph }) {
         alt={title}
         layout="fill"
         objectFit="cover"
-        priority={priority}
+        priority
       />
 
       <span className="absolute w-full h-full opacity-50 bg-black" />

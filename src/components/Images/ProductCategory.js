@@ -32,7 +32,7 @@ export default function ProductCategory({ data, paragraph, className }) {
               objectFit="cover"
               width={850}
               height={400}
-              priority={true}
+              priority
             />
             {/* <div className={"bg-black opacity-20 absolute w-full h-full bottom-0"} /> */}
           </div>

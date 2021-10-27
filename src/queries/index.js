@@ -214,6 +214,10 @@ export const GET_HOME = gql`
       date
       uri
       content
+      acf {
+        heading
+        text
+      }
       ${categoriesToShowInSlider}
       seo {
         ...seoFragment

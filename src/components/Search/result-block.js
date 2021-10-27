@@ -8,42 +8,50 @@ import { shrinkTextLength } from "../../utils/miscellaneous";
 import { getImageBySize } from "../../utils/miscellaneous";
 import { imageOptions } from "../../utils/page-options";
 
-const ResultBlock = ({ key, title, categoryName, content, uri, images, isProduct }) => {
-
+const ResultBlock = ({
+  key,
+  title,
+  categoryName,
+  content,
+  uri,
+  images,
+  isProduct,
+}) => {
   const size = imageOptions.variousImage.size;
   const priority = imageOptions.variousImage.priority;
   const [category, setCategory] = useState("");
   const [resultUri, setResultUri] = useState("");
   // const resultUri = isProduct ? slashToHash(uri) : uri;
-  
+
   useEffect(() => {
     setCategory(categoryName);
     setResultUri(isProduct ? slashToHash(uri) : uri);
   }, []);
-  
-  const slashToHash = (uri) => {
 
-    String.prototype.replaceAt = function(index, replacement) {
+  const slashToHash = (uri) => {
+    String.prototype.replaceAt = function (index, replacement) {
       if (index >= this.length) {
-          return this.valueOf();
+        return this.valueOf();
       }
-      var chars = this.split('');
+      var chars = this.split("");
       chars[index] = replacement;
-      return chars.join('');
-    }
-    
-    let remSlashText = uri.replace(/\/$/, '');
-    let changeToHash = remSlashText.replaceAt(remSlashText.lastIndexOf("/"), "#");
-    
+      return chars.join("");
+    };
+
+    let remSlashText = uri.replace(/\/$/, "");
+    let changeToHash = remSlashText.replaceAt(
+      remSlashText.lastIndexOf("/"),
+      "#"
+    );
+
     setCategory("Product");
 
     return changeToHash;
-  }
-  
+  };
 
   return (
-    <div key={key} className="w-full md:w-1/4 px-0 md:px-6 pb-4 md:pb-6">
-      <Link href={resultUri} >
+    <div key={key} className="w-full">
+      <Link href={resultUri}>
         <a>
           <SimpleImage
             src={getImageBySize(images, size)}

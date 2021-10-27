@@ -8,9 +8,7 @@ import Layout from "../src/layout";
 import HeaderImage from "../src/components/Images/HeaderImage";
 import SearchBox from "../src/components/Search/search-box";
 import { isEmpty } from "lodash";
-import {
-  getTranslationIfExist,
-} from "../src/utils/miscellaneous";
+import { getTranslationIfExist } from "../src/utils/miscellaneous";
 import { useLazyQuery } from "@apollo/client";
 import Loading from "../src/components/Loading";
 import ErrorMessage from "../src/components/ErrorMessage";
@@ -119,7 +117,7 @@ export default function Search({ data }) {
         // size={imageOptions.header.size}
       />
       {/* <FullWithFrame> */}
-      <FullWithFrame>
+      <FullWithFrame maxWidth={"max-w-screen-xl"}>
         <SearchBox
           searchQuery={searchQuery}
           setSearchQuery={setSearchQuery}
@@ -144,20 +142,20 @@ export default function Search({ data }) {
             />
           )}
         </div>
-        <div className="flex flex-wrap ">
+        <div className="grid grid-cols-3 gap-8">
           {queryResult &&
             queryResult.map((result, index) =>
               result?.edges?.map(({ node }) => (
                 <>
-                <ResultBlock
-                  key={node?.id}
-                  title={node?.title}
-                  categoryName={queryResultCategory[index]}
-                  content={node?.content}
-                  uri={node?.uri}
-                  images={node?.acfFeaturedImage}
-                  isProduct={node?.acfIsProduct?.isProduct}
-                />
+                  <ResultBlock
+                    key={node?.id}
+                    title={node?.title}
+                    categoryName={queryResultCategory[index]}
+                    content={node?.content}
+                    uri={node?.uri}
+                    images={node?.acfFeaturedImage}
+                    isProduct={node?.acfIsProduct?.isProduct}
+                  />
                 </>
               ))
             )}
