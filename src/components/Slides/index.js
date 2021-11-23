@@ -7,7 +7,7 @@ import Arrow from "./Arrow";
 import ImageCard from "../Images/ImageCard";
 import Title from "../Title";
 import Date from "../Date";
-import { getImageBySize } from "../../utils/miscellaneous";
+import { getImageBySize, shuffleArray } from "../../utils/miscellaneous";
 import cx from "classnames";
 import FullWithFrame from "../../layout/views/full-width-frame";
 
@@ -23,13 +23,14 @@ export default function Slides({
   autoplay,
   removeItemBySlug,
   paragraph,
+  random,
 }) {
   if (isEmpty(data)) {
     return null;
   }
 
   useEffect(() => {
-    filterPosts();
+    filterPosts(data?.edges, random, categoriesToShow);
   }, []);
 
   // const [loaded, setLoaded] = useState(false);
@@ -38,32 +39,39 @@ export default function Slides({
   const [featuredImageLoaded, setFeaturedImageLoaded] = useState(false);
   const handleFeaturedImageLoaded = () => setFeaturedImageLoaded(true);
 
-  // Post Filter
-  const filterPosts = () => {
-    // Check if filtering is necessary. If not - return
+  // ***** Post Filter
+  const filterPosts = (postList, random, categoriesToShow) => {
+    let posts = postList;
+
+    // *** Randomise posts
+    if (random) {
+      posts = shuffleArray(posts);
+    }
+
+    // *** Check if filtering is necessary. If not - return
     if (isEmpty(categoriesToShow)) {
-      setFilteredPosts(data?.edges);
+      setFilteredPosts(posts);
       return;
     }
 
-    let findInCategories = [];
-    let posts = [];
+    let filteredPostSlugs = [];
+    let filteredPosts = [];
 
-    // Get filter slugs
-    categoriesToShow.map((cat) => findInCategories.push(cat?.slug));
+    // *** Get filter list slugs
+    categoriesToShow.map((cat) => filteredPostSlugs.push(cat?.slug));
 
-    // Scan posts categories
-    data?.edges.map((post) => {
-      findInCategories.map((categoryName) => {
+    // *** Add filtered post in array
+    posts.map((post) => {
+      filteredPostSlugs.map((categoryName) => {
         post?.node?.categories?.nodes?.find(({ slug }) => {
           if (slug.toLowerCase() === categoryName) {
-            posts.push(post);
+            filteredPosts.push(post);
           }
         });
       });
     });
     // Set posts with categories
-    setFilteredPosts(posts);
+    setFilteredPosts(filteredPosts);
   };
 
   const slidesToShow3 = slidesToShow < 5 ? true : false;
@@ -112,7 +120,7 @@ export default function Slides({
   };
   return (
     <>
-      {/* BIG FEATURED IMAGE */}
+      {/* ***** BIG FEATURED IMAGE */}
 
       {filteredPosts.map(({ node }, index) =>
         showFeatured && index === 0 ? (
@@ -169,7 +177,7 @@ export default function Slides({
         ) : null
       )}
 
-      {/* SLIDES */}
+      {/* ***** SLIDES */}
 
       <FullWithFrame topClasses={"mt-0"} botClasses={"mb-0"}>
         <div
@@ -182,13 +190,14 @@ export default function Slides({
             {filteredPosts.map(({ node }, index) =>
               showFeatured && !index
                 ? null
-                : removeItemBySlug !== node?.slug && (
+                : removeItemBySlug !== node?.slug &&
+                  index <= 30 && (
                     <ImageCard
                       classes={"p-0 py-3 sm:p-3 xl:p-5"}
                       key={node.id}
                       title={node?.title}
                       titleTextSize={"sm"}
-                      titleLength={60}
+                      titleLength={40}
                       date={node?.date}
                       paragraph={node?.acfGrowingTipsParagraph?.paragraph}
                       image={node?.acfFeaturedImage}

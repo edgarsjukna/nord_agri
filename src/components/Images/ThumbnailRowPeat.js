@@ -36,7 +36,13 @@ export default function ThumbnailRowPeat({ title, slug, fractionSize, image }) {
               {fractionSize}
             </p>
           </div>
-          <Image
+          <img
+            className="object-cover h-72 w-full"
+            onLoad={handleLoad}
+            src={getImageBySize(image, size)}
+            alt={title}
+          />
+          {/* <Image
             onLoad={handleLoad}
             src={getImageBySize(image, size)}
             alt={title}
@@ -45,7 +51,7 @@ export default function ThumbnailRowPeat({ title, slug, fractionSize, image }) {
             width={600}
             height={300}
             priority
-          />
+          /> */}
         </div>
       </div>
       <style jsx>

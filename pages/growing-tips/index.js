@@ -24,12 +24,12 @@ export default function Blog({ data }) {
   // Apollo Lazy Query data
   const [fetchPosts, { loading }] = useLazyQuery(GET_GROWING_TIPS_FILTER, {
     notifyOnNetworkStatusChange: true,
-    onCompleted: data => {
+    onCompleted: (data) => {
       setQueryResult(data?.growingTips ?? {});
     },
-    onError: error => {
+    onError: (error) => {
       setSearchError(error?.graphQLErrors ?? "");
-    }
+    },
   });
 
   // Handling Filter
@@ -53,8 +53,8 @@ export default function Blog({ data }) {
     fetchPosts({
       variables: {
         filterByLanguage: locale.toUpperCase(),
-        categories: catStr
-      }
+        categories: catStr,
+      },
     });
   };
 
@@ -82,15 +82,15 @@ export async function getStaticProps({ locale }) {
       uri: `/${slugs.growingTips.slug}/`,
       contentLanguage: locale.toUpperCase(),
       filterByLanguage: locale.toUpperCase(),
-      menuLanguage: locale.toUpperCase()
-    }
+      menuLanguage: locale.toUpperCase(),
+    },
   });
 
   const defaultProps = {
     props: {
-      data: data || {}
+      data: data || {},
     },
-    revalidate: 1
+    revalidate: 60,
   };
   return defaultProps;
   // return handleRedirectsAndReturnData( defaultProps, data, errors, 'page' );

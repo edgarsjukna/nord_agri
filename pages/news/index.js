@@ -5,7 +5,6 @@ import { GET_NEWS } from "../../src/queries";
 import { slugs } from "../../src/utils/slugs";
 
 export default function News({ data }) {
-
   return (
     <Layout data={data}>
       <NewsView
@@ -26,14 +25,14 @@ export async function getStaticProps({ locale }) {
       contentLanguage: locale.toUpperCase(),
       filterByLanguage: locale.toUpperCase(),
       menuLanguage: locale.toUpperCase(),
-    }
+    },
   });
 
   const defaultProps = {
     props: {
-      data: data || {}
+      data: data || {},
     },
-    revalidate: 1
+    revalidate: 60,
   };
   return defaultProps;
 }

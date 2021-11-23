@@ -39,15 +39,15 @@ export async function getStaticProps({ params, locale }) {
         `${slugs.products.parrent}/${slugs.products.children.naHobby.slug}/${params?.slug}` ??
         "/",
       contentLanguage: locale.toUpperCase(),
-      menuLanguage: locale.toUpperCase()
-    }
+      menuLanguage: locale.toUpperCase(),
+    },
   });
 
   const defaultProps = {
     props: {
-      data: data || {}
+      data: data || {},
     },
-    revalidate: 1
+    revalidate: 60,
   };
 
   // console.log(2106092215, defaultProps)
@@ -59,7 +59,7 @@ export async function getStaticProps({ params, locale }) {
 
 export async function getStaticPaths() {
   const { data } = await client.query({
-    query: GET_PRODCTS
+    query: GET_PRODCTS,
   });
 
   // console.log(2106092200, data?.products?.children?.nodes)
@@ -70,7 +70,7 @@ export async function getStaticPaths() {
         ({ slug }) =>
           `/${slugs.products.parrent}/${slugs.products.children.naHobby.slug}/${slug}`
       ) || [],
-    fallback: true
+    fallback: true,
   };
 }
 

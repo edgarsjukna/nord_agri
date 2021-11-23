@@ -11,6 +11,7 @@ import Button from "../../components/Button";
 import { dictionary } from "../../translations";
 import Date from "../../components/Date";
 import cx from "classnames";
+import { getImageBySize } from "../../utils/miscellaneous";
 // import Image from 'next/image'
 // import { imageOptions } from "../../utils/page-options";
 
@@ -45,7 +46,7 @@ export default function Blog({ page, news, growingTips, parentSlug }) {
             <div className="flex flex-col lg:flex-row">
               <div className="w-full lg:w-4/12">
                 <SimpleImage
-                  src={node?.acfFeaturedImage?.featuredImage?.sourceUrl}
+                  src={getImageBySize(node?.acfFeaturedImage, "large")}
                   alt={node?.title}
                   width="600"
                   height="400"

@@ -33,6 +33,7 @@ export default function GrowingTips({
         slidesToShow={slidesToShow}
         categoriesToShow={categoriesToShow}
         autoplay={true}
+        random={true}
         removeItemBySlug={removeItemBySlug}
       />
       {/* </div> */}

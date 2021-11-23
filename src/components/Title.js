@@ -7,8 +7,8 @@ export default function Title({ title, size, titleLength }) {
     <h3
       style={{ lineHeight: "1.3em" }}
       className={cx(
-        size === "sm" && "text-lg lg:text-base xl:text-lg",
-        size === "md" && "text-xl lg:text-2xl",
+        size === "sm" && "text-2xl lg:text-base xl:text-lg",
+        size === "md" && "text-2xl lg:text-2xl",
         size === "lg" && "text-4xl xl:text-5xl",
         "text-white px-6"
       )}

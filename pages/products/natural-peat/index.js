@@ -228,7 +228,7 @@ export async function getStaticProps({ defaultLocale, locale }) {
     props: {
       data: data || {},
     },
-    revalidate: 1,
+    revalidate: 60,
   };
   return defaultProps;
 }

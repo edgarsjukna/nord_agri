@@ -42,6 +42,14 @@ export default function ImageCard({
             )}
           >
             <div className={cx(loaded ? "opacity-100" : "opacity-0")}>
+              {/* <Image
+                className={"absolue"}
+                src={getImageBySize(image, size)}
+                alt={title}
+                width={width ? width : 630}
+                height={height ? height : 400}
+                onLoad={handleLoad}
+              /> */}
               <Image
                 className={"absolue"}
                 src={getImageBySize(image, size)}
@@ -66,7 +74,7 @@ export default function ImageCard({
 
                 {paragraph ? (
                   <p className="text-white px-6 pt-3 pb-5 text-sm leading-snug">
-                    {paragraph}
+                    {shrinkTextLength(paragraph, titleLength)}
                   </p>
                 ) : (
                   <Date

@@ -30,15 +30,15 @@ export async function getStaticProps({ params, locale }) {
     variables: {
       id: params?.slug ?? "/",
       contentLanguage: locale.toUpperCase(),
-      menuLanguage: locale.toUpperCase()
-    }
+      menuLanguage: locale.toUpperCase(),
+    },
   });
 
   const defaultProps = {
     props: {
-      data: data || {}
+      data: data || {},
     },
-    revalidate: 1
+    revalidate: 60,
   };
 
   return defaultProps;
@@ -48,13 +48,13 @@ export async function getStaticProps({ params, locale }) {
 
 export async function getStaticPaths() {
   const { data } = await client.query({
-    query: GET_NEWS_SLUGS
+    query: GET_NEWS_SLUGS,
   });
 
   const pathsData = [];
 
   data?.news?.nodes &&
-    data?.news?.nodes.map(post => {
+    data?.news?.nodes.map((post) => {
       if (!isEmpty(post?.slug)) {
         console.log(post?.slug);
         pathsData.push({ params: { slug: post?.slug } });
@@ -64,6 +64,6 @@ export async function getStaticPaths() {
   return {
     paths: pathsData,
     // paths: data?.posts?.edges.map(({ node }) => `/${slugs.news.slug}/${node.slug}`) || [],
-    fallback: true
+    fallback: true,
   };
 }

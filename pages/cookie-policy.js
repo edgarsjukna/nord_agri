@@ -6,7 +6,11 @@ import { GET_PAGE } from "../src/queries";
 export default function Logistics({ data }) {
   return (
     <Layout data={data}>
-      <PageView classnames={"cookie-policy"} page={data.page} growingTips={data.growingTips} />
+      <PageView
+        classnames={"cookie-policy"}
+        page={data.page}
+        growingTips={data.growingTips}
+      />
     </Layout>
   );
 }
@@ -25,7 +29,7 @@ export async function getStaticProps({ locale }) {
     props: {
       data: data || {},
     },
-    revalidate: 1
+    revalidate: 60,
   };
 
   return defaultProps;
