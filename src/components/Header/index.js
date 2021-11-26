@@ -7,7 +7,7 @@ export default function Header({ children }) {
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <header className="flex items-center justify-between flex-wrap bg-na-black ">
-        { children }
+        {children}
       </header>
     </>
   );

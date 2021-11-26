@@ -17,9 +17,7 @@ const MenuItems = ({ menuItems, stickyMenu, slug }) => {
     >
       <div
         className={cx(
-          stickyMenu
-            ? "px-8 py-1"
-            : "px-8 py-6 border-b border-white border-opacity-25",
+          stickyMenu ? "px-8 py-1" : "px-8 py-6",
           "relative transition-all max-w-screen-xl flex justify-between items-center mx-auto"
         )}
       >

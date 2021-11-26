@@ -33,7 +33,6 @@ const MenuItemsMobile = ({ menuItems, stickyMenu, slug }) => {
       <div
         className={cx(
           // stickyMenu ? "h-auto" : "h-28",
-          "border-b border-white border-opacity-25",
           "h-auto relative max-w-screen-xl flex justify-between items-center mx-auto"
         )}
       >

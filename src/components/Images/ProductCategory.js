@@ -8,7 +8,12 @@ import { isEmpty } from "lodash";
 import { imageOptions } from "../../utils/page-options";
 import cx from "classnames";
 
-export default function ProductCategory({ data, paragraph, className }) {
+export default function ProductCategory({
+  data,
+  paragraph,
+  className,
+  customSlug,
+}) {
   if (isEmpty(data)) {
     return <div>no data in ProductCategory Component</div>;
   }
@@ -21,7 +26,7 @@ export default function ProductCategory({ data, paragraph, className }) {
     // px-0 lg:px-4 xl:px-6 py-4 xl:py-5
     // w-full
     <div className={cx(className, "w-full")}>
-      <Link href={data?.uri}>
+      <Link href={customSlug ? customSlug : data?.uri}>
         <a className="flex flex-col border bg-white duration-300 ease-in-out transform lg:hover:scale-105 ">
           {/* shadow-lg lg:hover:shadow-2xl */}
           <div className="relative flex">

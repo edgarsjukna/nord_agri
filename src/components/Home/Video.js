@@ -28,7 +28,7 @@ export default function Video() {
       >
         <ReactPlayer
           onReady={handleLoad}
-          url="/na-home-video.m4v"
+          url="/na-home-video.mp4"
           loop={true}
           muted={true}
           playing={true}

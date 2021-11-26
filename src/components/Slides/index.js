@@ -82,7 +82,7 @@ export default function Slides({
     speed: 500,
     autoplaySpeed: 3000,
     slidesToShow: slidesToShow,
-    infinite: false,
+    infinite: filteredPosts.length > slidesToShow,
     slidesToScroll: 1,
     arrows: true,
     draggable: true,
@@ -94,7 +94,7 @@ export default function Slides({
         breakpoint: 1500,
         settings: {
           slidesToShow: 4,
-          infinite: true,
+          infinite: filteredPosts.length > 4,
           dots: true,
         },
       },
@@ -102,18 +102,21 @@ export default function Slides({
         breakpoint: 1100,
         settings: {
           slidesToShow: 3,
+          infinite: filteredPosts.length > 3,
         },
       },
       {
         breakpoint: 850,
         settings: {
           slidesToShow: 2,
+          infinite: filteredPosts.length > 2,
         },
       },
       {
         breakpoint: 620,
         settings: {
           slidesToShow: 1,
+          infinite: filteredPosts.length > 1,
         },
       },
     ],

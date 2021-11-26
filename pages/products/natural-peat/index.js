@@ -82,7 +82,7 @@ export default function NaturalPeat({ data }) {
                   height={90}
                 />
               </div>
-              <div className="flex-grow pl-1 md:pl-8 pt-2">
+              <div className="innerHtml flex-grow pl-1 md:pl-8 pt-2">
                 <div
                   dangerouslySetInnerHTML={{
                     __html: sanitize(
@@ -228,7 +228,7 @@ export async function getStaticProps({ defaultLocale, locale }) {
     props: {
       data: data || {},
     },
-    revalidate: 60,
+    revalidate: 10,
   };
   return defaultProps;
 }

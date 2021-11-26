@@ -68,7 +68,10 @@ export default function Blog({
                   (category) =>
                     category?.name !== "Uncategorized" &&
                     category?.count && (
-                      <li key={category?.id}>
+                      <li
+                        key={category?.id}
+                        className="block bg-transparent border-none"
+                      >
                         <ToggleButton
                           value={category?.name}
                           count={category?.count}

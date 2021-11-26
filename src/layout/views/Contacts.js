@@ -46,7 +46,7 @@ const Contacts = ({ page, news, growingTips }) => {
       <FullWithFrame maxWidth={"max-w-screen-xl"} botClasses="pb-0 lg:pb-6">
         <div id="write" className="w-full pb-10 lg:pb-14">
           <h2 className="text-center text-4xl font-semibold lg:mt-0 mb-12">
-            Write Us
+            Write to us
           </h2>
           <ContactForm styles={contactFormStyles} />
         </div>

@@ -19,11 +19,11 @@ export default function Home({ data }) {
   return (
     <Layout data={data}>
       <section className="select-none relative">
-        <div className="text-center text-white w-full absolute z-10 left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/3">
+        <div className="text-center text-white w-full absolute z-10 left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/3 pb-6">
           <h2 className="font-normal text-3xl lg:text-5xl">
             {translate(dictionary.homeHeaderFirstLine)}
           </h2>
-          <p className="font-semibold text-8xl lg:text-9xl pt-4 uppercase">
+          <p className="font-semibold text-8xl lg:text-9xl pt-4 px-6 uppercase">
             {translate(dictionary.homeHeaderSecondLine)}
           </p>
         </div>
@@ -61,7 +61,11 @@ export default function Home({ data }) {
       >
         <section className="flex flex-col lg:flex-row justify-center gap-10 sm:gap-16 py-10 sm:pt-14 sm:pb-12">
           <ProductCategory data={data?.pageHortiflor} paragraph />
-          <ProductCategory data={data?.pageSustainability} paragraph />
+          <ProductCategory
+            data={data?.pageSustainability}
+            customSlug={"about-us#sustainability"}
+            paragraph
+          />
         </section>
       </FullWithFrame>
 
