@@ -4,11 +4,6 @@ import cx from "classnames";
 import NordAgriLogo from "../../../Icons/na-logo";
 import ToggleShowButton from "./toggle-show-button";
 import Dropdown from "./dropdown";
-// import Arrow from "../arrow";
-// import Dropdown from "./dropdown";
-// import DropdownChilds from "./dropdown-childs";
-// import NavSearch from "../../../Search/nav-search";
-// import HeaderLogo from "../header-logo";
 
 const MenuItemsMobile = ({ menuItems, stickyMenu, slug }) => {
   // const [showMenu, setShowMenu] = useState(true);

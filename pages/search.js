@@ -142,7 +142,7 @@ export default function Search({ data }) {
             />
           )}
         </div>
-        <div className="grid grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {queryResult &&
             queryResult.map((result, index) =>
               result?.edges?.map(({ node }) => (

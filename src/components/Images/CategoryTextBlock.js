@@ -4,7 +4,7 @@ export default function CategoryTextBlock({ heading, text, imageUrl }) {
       className={"w-full border"}
       style={{
         backgroundImage: `url(${imageUrl})`,
-        backgroundPosition: "center",
+        backgroundPosition: "left",
         backgroundSize: "cover",
         backgroundRepeat: "no-repeat",
       }}

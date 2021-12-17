@@ -41,7 +41,12 @@ export default function ImageCard({
               "bg-na-gray-light-2 relative overflow-hidden duration-300 ease-in-out transition-transform transform xl:hover:scale-105"
             )}
           >
-            <div className={cx(loaded ? "opacity-100" : "opacity-0")}>
+            <div
+              className={cx(
+                loaded ? "opacity-100" : "opacity-0",
+                "transition-opacity duration-150"
+              )}
+            >
               {/* <Image
                 className={"absolue"}
                 src={getImageBySize(image, size)}
@@ -61,8 +66,18 @@ export default function ImageCard({
                 priority
                 onLoad={handleLoad}
               />
-              {/* <div className={cx(loaded && "bg-gradient-to-t from-black opacity-0", "absolute w-full h-full bottom-0")} /> */}
-              {/* <div className={cx(loaded && "bg-black opacity-30", "absolute w-full h-full bottom-0")} /> */}
+              <div
+                className={cx(
+                  loaded && "bg-gradient-to-t from-black opacity-50",
+                  "absolute w-full h-full bottom-0"
+                )}
+              />
+              {/* <div
+                className={cx(
+                  loaded && "bg-black opacity-20",
+                  "absolute w-full h-full bottom-0"
+                )}
+              /> */}
 
               {/** TODO: remove parentSlug everywhere and pass uri */}
               <div className="absolute w-full text-center bottom-0 left-0 right-0 ">

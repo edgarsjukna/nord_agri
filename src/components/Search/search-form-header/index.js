@@ -61,12 +61,9 @@ export default function SearchFormHeaderDesktop({
         </div>
       ) : (
         <>
-          <div className={`relative w-full block p-5 mt-3`}>
+          <div className={"relative w-full block p-5"}>
             <span className="cursor-pointer absolute right-5">
-              <div
-                onClick={handleSearchFromSubmit}
-                className="p-5"
-              >
+              <div onClick={handleSearchFromSubmit} className="p-5">
                 <Search classes="text-na-gray-dark text-2xl" />
               </div>
             </span>
@@ -75,7 +72,8 @@ export default function SearchFormHeaderDesktop({
               placeholder="Search..."
               value={searchQuery}
               onChange={(event) => setSearchQuery(event.target.value)}
-              className="text-na-gray-dark placeholder-na-gray-dark bg-na-gray-light text-sm w-full p-6 rounded-md" />
+              className="text-na-gray-dark placeholder-na-gray-dark bg-na-gray-light text-sm w-full p-6 rounded-md"
+            />
           </div>
         </>
       )}

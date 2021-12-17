@@ -9,8 +9,12 @@ export default function SimpleImage({ src, alt, width, height }) {
 
   return (
     <div className="bg-na-gray-light overflow-hidden">
-      <div className={cx(!loaded ? "opacity-0" : "opacity-100")}>
-        {/* <img onLoad={handleLoad} src={src} alt={alt} /> */}
+      <div
+        className={cx(
+          !loaded ? "opacity-0" : "opacity-100",
+          "transition-opacity duration-150"
+        )}
+      >
         <Image
           onLoad={handleLoad}
           priority

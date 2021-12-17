@@ -13,7 +13,7 @@ export default function MenuItems({ menuItems, slug, stickyMenu }) {
             key={item?.node?.id}
           >
             <Link href={item?.node?.path}>
-              <a className="text-lg text-na-gray-dark pl-10 py-8 mr-24 flex items-center">
+              <a className="text-lg text-na-gray-dark pl-10 py-7 mr-24 flex items-center">
                 {item?.node?.label}
               </a>
             </Link>

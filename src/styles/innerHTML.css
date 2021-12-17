@@ -73,12 +73,17 @@
   padding-top: 3.2rem;
   border-top: 1px solid #e7e7e7;
 }
+@media only screen and (max-width: 768px) {
+  .innerHtml .enthustiastic_innovation {
+    margin-top: 0rem;
+  }  
+}
 
 
 /* LOGISTICS TABLE */
 .innerHtml figure.logistics-table table {
   margin: 2rem 0;
-  table-layout: fixed;
+  /* table-layout: fixed; */
   /* width: 100%; */
 }
 
@@ -112,23 +117,10 @@
   min-width: 100px;
   padding: .7rem .5rem;
 }
-/* .innerHtml figure.logistics-table thead th:nth-child(2) { */
-  /* border-radius: 8px 0 0 0; */
-/* } */
-/* .innerHtml figure.logistics-table thead th:last-child { */
-  /* border-radius: 0 8px 0 0; */
-/* } */
-
 .innerHtml figure.logistics-table thead th:nth-child(1) {
   border-left-color: #FFFFFF;
   background-color: #FFFFFF;
 }
-/* .innerHtml figure.logistics-table tr:nth-child(1) td:nth-child(1) { */
-  /* border-radius: 8px 0 0 0; */
-/* } */
-/* .innerHtml figure.logistics-table tr:nth-child(5) td:nth-child(1) { */
-  /* border-radius: 0 0 0 8px; */
-/* } */
 
 .innerHtml figure.logistics-table tr:nth-child(1) td:nth-child(1) {
   background-color: #6bac1a;

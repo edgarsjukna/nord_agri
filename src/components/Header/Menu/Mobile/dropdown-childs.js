@@ -23,7 +23,7 @@ const DropdownChilds = ({ items }) => {
         width={"12px"}
         color={"text-na-gray-dark"}
         classNames={
-          "border-l absolute top-3 right-0 cursor-pointer my-2 py-5 px-8"
+          "border-l absolute top-3 right-0 cursor-pointer my-2 py-4 px-8"
         }
       />
       {show && !isEmpty(items) && (

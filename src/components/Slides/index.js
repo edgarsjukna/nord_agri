@@ -79,8 +79,8 @@ export default function Slides({
   const settings = {
     dots: true,
     autoplay: autoplay ? true : false,
-    speed: 500,
-    autoplaySpeed: 3000,
+    speed: 300,
+    autoplaySpeed: 4000,
     slidesToShow: slidesToShow,
     infinite: filteredPosts.length > slidesToShow,
     slidesToScroll: 1,
@@ -128,12 +128,12 @@ export default function Slides({
       {filteredPosts.map(({ node }, index) =>
         showFeatured && index === 0 ? (
           <Link key={node?.id} href={node?.uri}>
-            <a>
+            <a className="hidden sm:block">
               <div className={"bg-na-gray-light-2 relative mt-4 mb-6"}>
                 <div
                   className={cx(
                     !featuredImageLoaded ? "opacity-0" : "opacity-100",
-                    "hidden sm:block"
+                    ""
                   )}
                 >
                   <div className="max-w-screen-lg absolute z-20 w-full text-center bottom-1 left-1/2 transform -translate-x-1/2 mb-3 lg:mb-10">
@@ -148,8 +148,10 @@ export default function Slides({
                       )}
                     </div>
                   </div>
-                  {/* <span className="rounded-md absolute z-10 w-full h-full opacity-70 bg-gradient-to-t from-black to-transparent"></span> */}
-                  {/* <span className="rounded-md absolute z-10 w-full h-full bg-black opacity-30"></span> */}
+                  {/* Gradiant shading */}
+                  <span className="absolute bottom-0 z-10 w-full h-1/2 opacity-50 bg-gradient-to-t from-black to-transparent"></span>
+                  {/* Solid shading */}
+                  {/* <span className="rounded-md absolute z-10 w-full h-full bg-black opacity-20"></span> */}
                   <Image
                     onLoad={handleFeaturedImageLoaded}
                     // src={node?.acfFeaturedImage?.featuredImage?.sourceUrl}
@@ -200,7 +202,7 @@ export default function Slides({
                       key={node.id}
                       title={node?.title}
                       titleTextSize={"sm"}
-                      titleLength={40}
+                      titleLength={60}
                       date={node?.date}
                       paragraph={node?.acfGrowingTipsParagraph?.paragraph}
                       image={node?.acfFeaturedImage}
