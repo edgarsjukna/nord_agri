@@ -328,17 +328,25 @@ export const GET_PRODUCTS_CATEGORIES = gql`
       date
       uri
       content
-      ${categoriesToShowInSlider}
-      ${acfThumbnails}
+      acf {
+        heading
+        text
+      }
       seo {
         ...seoFragment
       }
+      ${categoriesToShowInSlider}
+      ${acfThumbnails}
       translation(language: $contentLanguage) {
         title
         slug
         date
         uri
         content
+        acf {
+          heading
+          text
+        }
         seo {
           ...seoFragment
         }

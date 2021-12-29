@@ -34,27 +34,11 @@ export default function Products({ data }) {
       <FullWithFrame maxWidth={"max-w-screen-xl"}>
         <ProductCategories data={data} columns={2} hideTextBlock>
           <CategoryTextBlock
-            heading={"In Peat We Trust"}
-            text={
-              "Primis ullamcorper bibendum a dictum semper natoque scelerisque taciti eros cursus."
-            }
+            heading={data?.page?.acf?.heading}
+            text={data?.page?.acf?.text}
             imageUrl={"/chemical-bg.svg"}
           />
         </ProductCategories>
-        {/* <section className="flex flex-col lg:flex-row gap-12 pt-6 pb-10">
-          {pageChildrens &&
-            pageChildrens.map((children, index) => (
-              <ProductCategory
-                data={children}
-                key={children?.id}
-                className={cx(
-                  !index && "pl-0 md:pl-0 lg:pl-0 xl:pl-0",
-                  index === pageChildrens.length - 1 &&
-                    "pr-0 md:pr-0 lg:pr-0 xl:pr-0"
-                )}
-              />
-            ))}
-        </section> */}
       </FullWithFrame>
       <Social />
       <GrowingTips

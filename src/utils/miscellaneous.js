@@ -34,7 +34,7 @@ export const shrinkTextLength = (inText, maxLength, remTags) => {
 
   // Remove HTML tags
   if (remTags === undefined || remTags === true || remTags !== false) {
-    text = text.replace(/<[^>]*>/g, "");
+    text = text.replace(/<[^>]*>/g, "").replace(/\&nbsp;/g, " ");
   }
 
   if (inText.length > maxLength && maxLength !== 0) {
