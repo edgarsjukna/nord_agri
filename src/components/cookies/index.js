@@ -4,7 +4,7 @@ import { useRouter } from "next/router";
 import Link from "next/link";
 
 export default function CookiesInfo() {
-  const [visible, setVisible] = useState(true);
+  const [visible, setVisible] = useState(false);
   const cookieName = "na-cookies-2108232014";
   const cookies = new Cookies();
   const router = useRouter();
