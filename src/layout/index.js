@@ -33,16 +33,36 @@ export default function Layout({ data, children }) {
             className="yoast-schema-graph"
             key="yoastSchema"
             dangerouslySetInnerHTML={{
-              __html: sanitize(__content.seo.schemaDetails)
+              __html: sanitize(__content.seo.schemaDetails),
             }}
           />
         )}
+        {/* Global Site Tag (gtag.js) - Google Analytics */}
+        <script
+          async
+          src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GOOGLE_ANALYTICS}`}
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', '${process.env.NEXT_PUBLIC_GOOGLE_ANALYTICS}', {
+              page_path: window.location.pathname,
+            });
+          `,
+          }}
+        />
       </Head>
       {/* <div className={"fixed z-50 bottom-0 right-0 text-na-green-light bg-na-green-dark opacity-80 rounded m-1 px-2 py-1 text-xs"}>v0.5</div> */}
-      <Menu className headerMenu={headerMenu} languages={languages} slug={slug} />
-      <main className="bg-white">
-        {children}
-      </main>
+      <Menu
+        className
+        headerMenu={headerMenu}
+        languages={languages}
+        slug={slug}
+      />
+      <main className="bg-white">{children}</main>
       <CookiesInfo />
       <Footer footerMenu={footerMenu} />
     </>
@@ -51,10 +71,10 @@ export default function Layout({ data, children }) {
 
 Layout.propTypes = {
   headerMenu: PropTypes.object,
-  slug: PropTypes.string
+  slug: PropTypes.string,
 };
 
 Layout.defaultProps = {
   headerMenu: {},
-  slug: ""
+  slug: "",
 };

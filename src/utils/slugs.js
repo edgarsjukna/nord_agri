@@ -3,24 +3,27 @@ export const slugs = {
     parrent: "products",
     children: {
       naSubstrates: {
-        slug: "substartes"
+        slug: "substrates",
+        materialsAdditiveOptions: {
+          slug: "materials-additive-options",
+        },
       },
       naHobby: {
         slug: "hobby-and-organics",
         organic: {
-          slug: "organics"
-        }
+          slug: "organics",
+        },
       },
       naNatural: {
-        slug: "natural-peat"
-      }
-    }
+        slug: "natural-peat",
+      },
+    },
   },
   news: {
-    slug: "news"
+    slug: "news",
   },
   growingTips: {
-    slug: "growing-tips"
+    slug: "growing-tips",
   },
 };
 

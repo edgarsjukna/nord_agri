@@ -40,19 +40,13 @@ export default function Products({ data }) {
                 className="w-14 bg-na-green-dark rounded-full mt-6 mb-1"
               />
               <Button
-                href="/products/substartes/materials-additive-options"
+                href={`/products/${slugs.products.children.naSubstrates.slug}/${slugs.products.children.naSubstrates.materialsAdditiveOptions.slug}`}
                 classNames="mt-6 mb-1"
               >
                 View options
               </Button>
             </div>
           </div>
-          {/* <div className="text-lg text-center text-na-green-dark font-bold lg:col-start-1 lg:col-end-3 border border-na-green-dark border-opacity-20 bg-na-green-light-lighter pt-10 pb-4 -mt-6 mb-8">
-            <p>See the available substrate materials and additive options</p>
-            <Button href="/products/substartes/materials-additive-options">
-              View options
-            </Button>
-          </div> */}
         </ProductCategories>
       </FullWithFrame>
       <Social removeLRPadding={true} />

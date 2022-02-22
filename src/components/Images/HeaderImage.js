@@ -23,9 +23,9 @@ export default function HeaderImage({ title, image, date, paragraph }) {
       <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 max-w-screen-lg text-center flex flex-col items-center justify-center w-full h-64 px-8">
         <h1
           className={cx(
-            title.length < 20
+            title.length < 30
               ? "text-5xl"
-              : title.length < 40
+              : title.length < 50
               ? "text-4xl"
               : "text-3xl",
             "font-semibold leading-snug text-white pb-6"
