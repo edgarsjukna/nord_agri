@@ -20,7 +20,7 @@ export default function Layout({ data, children }) {
     return null;
   }
 
-  console.log(`Data from layout in ${asPath}`, data);
+  // console.log(`Data from layout in ${asPath}`, data);
 
   return (
     <>

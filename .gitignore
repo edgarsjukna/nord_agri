@@ -8,6 +8,11 @@
 # testing
 /coverage
 
+# archives
+.zip
+.rar
+.7zip
+
 # next.js
 /.next/
 /out/

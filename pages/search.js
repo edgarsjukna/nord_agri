@@ -36,7 +36,7 @@ export default function Search({ data }) {
   // const size = imageOptions.variousImage.size;
   // const priority = imageOptions.variousImage.priority;
 
-  console.log(2107261423, queryResult);
+  // console.log(2107261423, queryResult);
 
   // rerender if get result
   useEffect(() => {
