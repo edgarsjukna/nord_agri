@@ -9,9 +9,9 @@
 /coverage
 
 # archives
-.zip
-.rar
-.7zip
+*.7z
+*.rar
+*.zip
 
 # next.js
 /.next/
