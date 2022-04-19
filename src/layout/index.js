@@ -10,7 +10,7 @@ import PropTypes from "prop-types";
 import CookiesInfo from "../components/cookies";
 
 export default function Layout({ data, children }) {
-  const { asPath } = useRouter();
+  // const { asPath } = useRouter();
   const { page, post, languages, headerMenu, footerMenu, slug } = data || {};
   const content = page ? page : post;
   const __content = getTranslationIfExist(content);
