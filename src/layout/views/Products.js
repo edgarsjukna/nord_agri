@@ -1,20 +1,20 @@
-import { isEmpty } from "lodash";
-import { sanitize } from "../../utils/sanitize";
+import { isEmpty } from 'lodash';
+import { sanitize } from '../../utils/sanitize';
 import {
   getImageBySize,
   getTranslationIfExist,
-} from "../../utils/miscellaneous";
-import HeaderImage from "../../components/Images/HeaderImage";
-import GrowingTips from "../../components/GrowingTips";
-import H3Green from "../../components/Headings/H3Green";
-import StickyList from "../../components/products/sticky-list";
-import SectionHeading from "../../components/products/section-heading";
-import { imageOptions } from "../../utils/page-options";
-import SimpleImage from "../../components/Images/SimpleImage";
-import FullWithFrame from "../views/full-width-frame";
-import { Element } from "react-scroll";
-import cx from "classnames";
-import Social from "../../components/Social";
+} from '../../utils/miscellaneous';
+import HeaderImage from '../../components/Images/HeaderImage';
+import GrowingTips from '../../components/GrowingTips';
+import H3Green from '../../components/Headings/H3Green';
+import StickyList from '../../components/products/sticky-list';
+import SectionHeading from '../../components/products/section-heading';
+import { imageOptions } from '../../utils/page-options';
+import SimpleImage from '../../components/Images/SimpleImage';
+import FullWithFrame from '../views/full-width-frame';
+import { Element } from 'react-scroll';
+import cx from 'classnames';
+import Social from '../../components/Social';
 
 export default function Products({
   page,
@@ -33,7 +33,7 @@ export default function Products({
   return (
     <>
       <HeaderImage title={_page?.title} image={page?.acfFeaturedImage} />
-      <FullWithFrame maxWidth={"max-w-screen-xl"}>
+      <FullWithFrame maxWidth={'max-w-screen-xl'}>
         <article className="text-base leading-relaxed">
           <div
             className="innerHtml"
@@ -41,7 +41,7 @@ export default function Products({
               __html: sanitize(_page?.content),
             }}
           />
-          <div className={cx(_page?.content && "pt-2", "flex flex-row")}>
+          <div className={cx(_page?.content && 'pt-2', 'flex flex-row')}>
             <section className="w-flex lg:w-9/12">
               {products &&
                 products?.children?.nodes.map((product, index) => (
@@ -52,8 +52,8 @@ export default function Products({
                     />
 
                     <H3Green
-                      classNames={"mt-8 mb-6 md:mb-4"}
-                      textSize={"text-lg md:text-base"}
+                      classNames={'mt-8 mb-6 md:mb-4'}
+                      textSize={'text-lg md:text-base'}
                     >
                       {product?.title}
                     </H3Green>
@@ -63,7 +63,7 @@ export default function Products({
                     >
                       <div
                         className={`w-full md:w-7/12 ${
-                          index % 2 ? "md:pl-8" : "md:pr-10"
+                          index % 2 ? 'md:pl-8' : 'md:pr-10'
                         }`}
                       >
                         <div
@@ -75,7 +75,7 @@ export default function Products({
                       </div>
                       <div
                         className={`w-full md:w-5/12 px-2 mt-2 mb-4 md:mb-0 order-first ${
-                          index % 2 ? "md:order-first" : "md:order-last"
+                          index % 2 ? 'md:order-first' : 'md:order-last'
                         }`}
                       >
                         {!isEmpty(

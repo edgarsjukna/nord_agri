@@ -1,13 +1,13 @@
-import Head from "next/head";
-import Menu from "../components/Header/Menu";
-import Footer from "../components/Footer";
-import Seo from "../components/Seo";
-import { isEmpty } from "lodash";
-import { sanitize } from "../utils/sanitize";
-import { useRouter } from "next/router";
-import { getTranslationIfExist } from "../utils/miscellaneous";
-import PropTypes from "prop-types";
-import CookiesInfo from "../components/cookies";
+import Head from 'next/head';
+import Menu from '../components/Header/Menu';
+import Footer from '../components/Footer';
+import Seo from '../components/Seo';
+import { isEmpty } from 'lodash';
+import { sanitize } from '../utils/sanitize';
+import { useRouter } from 'next/router';
+import { getTranslationIfExist } from '../utils/miscellaneous';
+import PropTypes from 'prop-types';
+import CookiesInfo from '../components/cookies';
 
 export default function Layout({ data, children }) {
   // const { asPath } = useRouter();
@@ -16,7 +16,7 @@ export default function Layout({ data, children }) {
   const __content = getTranslationIfExist(content);
 
   if (isEmpty(content)) {
-    console.error("No data received in main Layout");
+    console.error('No data received in main Layout');
     return null;
   }
 
@@ -76,5 +76,5 @@ Layout.propTypes = {
 
 Layout.defaultProps = {
   headerMenu: {},
-  slug: "",
+  slug: '',
 };
