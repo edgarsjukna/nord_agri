@@ -1,17 +1,17 @@
-import Layout from "../src/layout";
-import ProductCategory from "../src/components/Images/ProductCategory";
-import CategoryTextBlock from "../src/components/Images/CategoryTextBlock";
+import Layout from '../src/layout';
+import ProductCategory from '../src/components/Images/ProductCategory';
+import CategoryTextBlock from '../src/components/Images/CategoryTextBlock';
 // import ImageCard from "../src/components/Images/ImageCard";
-import Video from "../src/components/Home/Video";
-import Social from "../src/components/Social";
-import client from "../src/utils/apollo-client";
-import translate from "../src/utils/miscellaneous";
-import { dictionary } from "../src/translations";
-import { GET_HOME } from "../src/queries";
-import GrowingTips from "../src/components/GrowingTips";
-import LatestNews from "../src/components/LatestNews";
+import Video from '../src/components/Home/Video';
+import Social from '../src/components/Social';
+import client from '../src/utils/apollo-client';
+import translate from '../src/utils/miscellaneous';
+import { dictionary } from '../src/translations';
+import { GET_HOME } from '../src/queries';
+import GrowingTips from '../src/components/GrowingTips';
+import LatestNews from '../src/components/LatestNews';
 // import cx from "classnames";
-import FullWithFrame from "../src/layout/views/full-width-frame";
+import FullWithFrame from '../src/layout/views/full-width-frame';
 
 export default function Home({ data }) {
   // const twoPages = [data?.pageHortiflor, data?.pageSustainability];
@@ -31,9 +31,9 @@ export default function Home({ data }) {
       </section>
 
       <FullWithFrame
-        maxWidth={"max-w-screen-xl"}
-        topClasses={"mt-0"}
-        botClasses={"mb-16"}
+        maxWidth={'max-w-screen-xl'}
+        topClasses={'mt-0'}
+        botClasses={'mb-16'}
       >
         {/* <section className="px-8 lg:px-12"> */}
         <h1 className="text-center text-4xl font-semibold pt-8 lg:pt-6 pb-12">
@@ -47,7 +47,7 @@ export default function Home({ data }) {
           <CategoryTextBlock
             heading={data?.page?.acf?.heading}
             text={data?.page?.acf?.text}
-            imageUrl={"/chemical-bg.svg"}
+            imageUrl={'/chemical-bg.svg'}
           />
         </section>
       </FullWithFrame>
@@ -55,15 +55,15 @@ export default function Home({ data }) {
       <Social />
 
       <FullWithFrame
-        maxWidth={"max-w-screen-xl"}
-        topClasses={"mt-4"}
-        botClasses={"mb-0"}
+        maxWidth={'max-w-screen-xl'}
+        topClasses={'mt-4'}
+        botClasses={'mb-0'}
       >
         <section className="flex flex-col lg:flex-row justify-center gap-10 sm:gap-16 py-10 sm:pt-14 sm:pb-12">
           <ProductCategory data={data?.pageHortiflor} paragraph />
           <ProductCategory
             data={data?.pageSustainability}
-            customSlug={"about-us#sustainability"}
+            customSlug={'about-us#sustainability'}
             paragraph
           />
         </section>
@@ -73,14 +73,14 @@ export default function Home({ data }) {
         data={data.growingTips}
         showFeatured={true}
         slidesToShow={3}
-        classnames={"pt-0 pb-1"}
+        classnames={'pt-0 pb-1'}
       />
       <div className="bg-white">
         <LatestNews
           data={data.news}
           showFeatured={false}
           slidesToShow={4}
-          classnames={"pt-4 pb-4"}
+          classnames={'pt-4 pb-4'}
         />
       </div>
     </Layout>
@@ -91,7 +91,7 @@ export async function getStaticProps({ locale }) {
   const { data, errors } = await client.query({
     query: GET_HOME,
     variables: {
-      uri: "/",
+      uri: '/',
       contentLanguage: locale.toUpperCase(),
       filterByLanguage: locale.toUpperCase(),
       menuLanguage: locale.toUpperCase(),
