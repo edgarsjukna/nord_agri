@@ -1,11 +1,10 @@
-const path = require("path");
+const path = require('path');
 
 module.exports = {
   env: {
     // WP_API_URL: "http://localhost/nordagri/graphql",
-    WP_API_URL: "https://api.nordagri.com/graphql/",
-    NEXTJS_URL: "https://dev.nordagri.com/",
-    // NEXTJS_URL: "http://localhost:3000/",
+    WP_API_URL: 'https://api.nordagri.com/graphql',
+    NEXTJS_URL: 'https://nordagri.com',
   },
   // distDir: "_next",
   trailingSlash: false,
@@ -19,14 +18,14 @@ module.exports = {
   // assetPrefix: process.env.NODE_ENV === 'production' ? '/src/' : '',
   // assetPrefix: '/src'
   sassOptions: {
-    includePaths: [path.join(__dirname, "styles")],
+    includePaths: [path.join(__dirname, 'styles')],
   },
   i18n: {
     localeDetection: false,
-    locales: ["en", "lv", "ru"],
-    defaultLocale: "en",
+    locales: ['en', 'lv', 'ru'],
+    defaultLocale: 'en',
   },
   images: {
-    domains: ["localhost", "api.nordagri.com"],
+    domains: ['localhost', 'api.nordagri.com'],
   },
 };
