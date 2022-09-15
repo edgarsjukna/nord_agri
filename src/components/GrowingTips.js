@@ -1,9 +1,9 @@
-import React from "react";
-import Slides from "./Slides";
-import translate from "../utils/miscellaneous";
-import { dictionary } from "../translations";
-import { slugs } from "../../src/utils/slugs";
-import cx from "classnames";
+import React from 'react';
+import Slides from './Slides';
+import translate from '../utils/miscellaneous';
+import { dictionary } from '../translations';
+import { slugs } from '../../src/utils/slugs';
+import cx from 'classnames';
 
 /**
  *
@@ -20,10 +20,10 @@ export default function GrowingTips({
   classnames,
 }) {
   return (
-    <section className={cx(classnames ? classnames : "pt-10 pb-10")}>
-      <h1 className="text-center text-4xl font-semibold pt-4 pb-6">
+    <section className={cx(classnames ? classnames : 'pt-10 pb-10')}>
+      <h2 className="text-center text-4xl font-semibold pt-4 pb-6">
         {translate(dictionary.growingTips)}
-      </h1>
+      </h2>
       {/* <div className="pb-8"> */}
       <Slides
         data={data}
